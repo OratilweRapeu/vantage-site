@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T00:17:24+00:00",
+ "updated": "2026-11-28T17:02:19+00:00",
  "order": [
   "PL",
   "PD",
@@ -300,8 +300,11 @@
        "name": "Coventry City"
       },
       "kickoff": "2026-11-28T15:00:00Z",
-      "status": "SCHEDULED",
-      "score": null
+      "status": "FT",
+      "score": [
+       3,
+       0
+      ]
      },
      {
       "home": {
@@ -313,8 +316,11 @@
        "name": "Brentford"
       },
       "kickoff": "2026-11-28T15:00:00Z",
-      "status": "SCHEDULED",
-      "score": null
+      "status": "FT",
+      "score": [
+       0,
+       4
+      ]
      },
      {
       "home": {

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T09:55:25Z",
+  "updated": "2026-11-28T17:01:55Z",
   "table": [
     {
       "position": 1,
@@ -80,6 +80,44 @@
     {
       "position": 5,
       "team": {
+        "id": 402,
+        "name": "Brentford FC",
+        "shortName": "Brentford",
+        "tla": "BRE",
+        "crest": "https://crests.football-data.org/402.png"
+      },
+      "playedGames": 12,
+      "form": null,
+      "won": 5,
+      "draw": 5,
+      "lost": 2,
+      "points": 20,
+      "goalsFor": 24,
+      "goalsAgainst": 11,
+      "goalDifference": 13
+    },
+    {
+      "position": 6,
+      "team": {
+        "id": 341,
+        "name": "Leeds United FC",
+        "shortName": "Leeds United",
+        "tla": "LEE",
+        "crest": "https://crests.football-data.org/341.png"
+      },
+      "playedGames": 12,
+      "form": null,
+      "won": 5,
+      "draw": 5,
+      "lost": 2,
+      "points": 20,
+      "goalsFor": 17,
+      "goalsAgainst": 9,
+      "goalDifference": 8
+    },
+    {
+      "position": 7,
+      "team": {
         "id": 1044,
         "name": "AFC Bournemouth",
         "shortName": "Bournemouth",
@@ -95,44 +133,6 @@
       "goalsFor": 18,
       "goalsAgainst": 14,
       "goalDifference": 4
-    },
-    {
-      "position": 6,
-      "team": {
-        "id": 402,
-        "name": "Brentford FC",
-        "shortName": "Brentford",
-        "tla": "BRE",
-        "crest": "https://crests.football-data.org/402.png"
-      },
-      "playedGames": 11,
-      "form": null,
-      "won": 4,
-      "draw": 5,
-      "lost": 2,
-      "points": 17,
-      "goalsFor": 20,
-      "goalsAgainst": 11,
-      "goalDifference": 9
-    },
-    {
-      "position": 7,
-      "team": {
-        "id": 341,
-        "name": "Leeds United FC",
-        "shortName": "Leeds United",
-        "tla": "LEE",
-        "crest": "https://crests.football-data.org/341.png"
-      },
-      "playedGames": 11,
-      "form": null,
-      "won": 4,
-      "draw": 5,
-      "lost": 2,
-      "points": 17,
-      "goalsFor": 14,
-      "goalsAgainst": 9,
-      "goalDifference": 5
     },
     {
       "position": 8,
@@ -276,15 +276,15 @@
         "tla": "COV",
         "crest": "https://crests.football-data.org/1076.png"
       },
-      "playedGames": 11,
+      "playedGames": 12,
       "form": null,
       "won": 4,
       "draw": 0,
-      "lost": 7,
+      "lost": 8,
       "points": 12,
       "goalsFor": 13,
-      "goalsAgainst": 21,
-      "goalDifference": -8
+      "goalsAgainst": 24,
+      "goalDifference": -11
     },
     {
       "position": 16,
@@ -352,15 +352,15 @@
         "tla": "MUN",
         "crest": "https://crests.football-data.org/66.png"
       },
-      "playedGames": 11,
+      "playedGames": 12,
       "form": null,
       "won": 1,
       "draw": 5,
-      "lost": 5,
+      "lost": 6,
       "points": 8,
       "goalsFor": 14,
-      "goalsAgainst": 23,
-      "goalDifference": -9
+      "goalsAgainst": 27,
+      "goalDifference": -13
     },
     {
       "position": 20,
@@ -7732,11 +7732,11 @@
       },
       "id": 560652,
       "utcDate": "2026-11-28T15:00:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "matchday": 12,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-11-28T01:32:01Z",
+      "lastUpdated": "2026-11-28T16:56:43Z",
       "homeTeam": {
         "id": 341,
         "name": "Leeds United FC",
@@ -7752,21 +7752,28 @@
         "crest": "https://crests.football-data.org/1076.png"
       },
       "score": {
-        "winner": null,
+        "winner": "HOME_TEAM",
         "duration": "REGULAR",
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 3,
+          "away": 0
         },
         "halfTime": {
-          "home": null,
-          "away": null
+          "home": 2,
+          "away": 0
         }
       },
       "odds": {
         "msg": "Activate Odds-Package in User-Panel to retrieve odds."
       },
-      "referees": []
+      "referees": [
+        {
+          "id": 11520,
+          "name": "Paul Tierney",
+          "type": "REFEREE",
+          "nationality": "England"
+        }
+      ]
     },
     {
       "area": {
@@ -7791,11 +7798,11 @@
       },
       "id": 560655,
       "utcDate": "2026-11-28T15:00:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "matchday": 12,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-11-28T00:20:30Z",
+      "lastUpdated": "2026-11-28T16:59:23Z",
       "homeTeam": {
         "id": 66,
         "name": "Manchester United FC",
@@ -7811,21 +7818,28 @@
         "crest": "https://crests.football-data.org/402.png"
       },
       "score": {
-        "winner": null,
+        "winner": "AWAY_TEAM",
         "duration": "REGULAR",
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 4
         },
         "halfTime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 2
         }
       },
       "odds": {
         "msg": "Activate Odds-Package in User-Panel to retrieve odds."
       },
-      "referees": []
+      "referees": [
+        {
+          "id": 11446,
+          "name": "Robert Jones",
+          "type": "REFEREE",
+          "nationality": "England"
+        }
+      ]
     },
     {
       "area": {
@@ -7884,7 +7898,14 @@
       "odds": {
         "msg": "Activate Odds-Package in User-Panel to retrieve odds."
       },
-      "referees": []
+      "referees": [
+        {
+          "id": 11405,
+          "name": "Michael Salisbury",
+          "type": "REFEREE",
+          "nationality": "England"
+        }
+      ]
     },
     {
       "area": {
