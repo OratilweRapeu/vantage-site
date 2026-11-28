@@ -569,27 +569,27 @@
         "pts": 18
       },
       {
-        "n": "Chelsea FC",
+        "n": "Aston Villa FC",
         "p": 8,
-        "pts": 16
+        "pts": 17
       },
       {
-        "n": "Everton FC",
+        "n": "Chelsea FC",
         "p": 9,
         "pts": 16
       },
       {
-        "n": "Tottenham Hotspur FC",
+        "n": "Everton FC",
         "p": 10,
+        "pts": 16
+      },
+      {
+        "n": "Tottenham Hotspur FC",
+        "p": 11,
         "pts": 15
       },
       {
         "n": "Hull City AFC",
-        "p": 11,
-        "pts": 14
-      },
-      {
-        "n": "Aston Villa FC",
         "p": 12,
         "pts": 14
       },
