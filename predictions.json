@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T22:53:49+00:00",
+ "updated": "2026-11-29T12:16:55+00:00",
  "order": [
   "PL",
   "PD",
@@ -300,11 +300,8 @@
        "name": "Coventry City"
       },
       "kickoff": "2026-11-28T15:00:00Z",
-      "status": "FT",
-      "score": [
-       3,
-       0
-      ]
+      "status": "SCHEDULED",
+      "score": null
      },
      {
       "home": {
@@ -316,11 +313,8 @@
        "name": "Brentford"
       },
       "kickoff": "2026-11-28T15:00:00Z",
-      "status": "FT",
-      "score": [
-       0,
-       4
-      ]
+      "status": "SCHEDULED",
+      "score": null
      },
      {
       "home": {
@@ -332,11 +326,8 @@
        "name": "Aston Villa"
       },
       "kickoff": "2026-11-28T17:30:00Z",
-      "status": "FT",
-      "score": [
-       2,
-       2
-      ]
+      "status": "SCHEDULED",
+      "score": null
      },
      {
       "home": {
@@ -348,8 +339,11 @@
        "name": "Liverpool"
       },
       "kickoff": "2026-11-29T12:00:00Z",
-      "status": "SCHEDULED",
-      "score": null
+      "status": "LIVE",
+      "score": [
+       0,
+       1
+      ]
      },
      {
       "home": {
