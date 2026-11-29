@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T20:44:33Z",
+  "updated": "2026-11-29T22:33:09Z",
   "table": [
     {
       "position": 1,
@@ -7930,11 +7930,11 @@
       },
       "id": 560656,
       "utcDate": "2026-11-29T12:00:00Z",
-      "status": "FINISHED",
+      "status": "TIMED",
       "matchday": 12,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-11-29T19:25:04Z",
+      "lastUpdated": "2026-11-29T00:20:26Z",
       "homeTeam": {
         "id": 62,
         "name": "Everton FC",
@@ -7950,15 +7950,15 @@
         "crest": "https://crests.football-data.org/64.png"
       },
       "score": {
-        "winner": "DRAW",
+        "winner": null,
         "duration": "REGULAR",
         "fullTime": {
-          "home": 1,
-          "away": 1
+          "home": null,
+          "away": null
         },
         "halfTime": {
-          "home": 1,
-          "away": 1
+          "home": null,
+          "away": null
         }
       },
       "odds": {
@@ -7996,11 +7996,11 @@
       },
       "id": 560657,
       "utcDate": "2026-11-29T14:05:00Z",
-      "status": "FINISHED",
+      "status": "TIMED",
       "matchday": 12,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-11-29T19:25:04Z",
+      "lastUpdated": "2026-11-29T01:32:01Z",
       "homeTeam": {
         "id": 63,
         "name": "Fulham FC",
@@ -8016,15 +8016,15 @@
         "crest": "https://crests.football-data.org/bournemouth.png"
       },
       "score": {
-        "winner": "AWAY_TEAM",
+        "winner": null,
         "duration": "REGULAR",
         "fullTime": {
-          "home": 1,
-          "away": 2
+          "home": null,
+          "away": null
         },
         "halfTime": {
-          "home": 1,
-          "away": 1
+          "home": null,
+          "away": null
         }
       },
       "odds": {
@@ -8062,11 +8062,11 @@
       },
       "id": 560659,
       "utcDate": "2026-11-29T14:05:00Z",
-      "status": "FINISHED",
+      "status": "TIMED",
       "matchday": 12,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-11-29T19:25:04Z",
+      "lastUpdated": "2026-11-29T00:20:26Z",
       "homeTeam": {
         "id": 397,
         "name": "Brighton & Hove Albion FC",
@@ -8082,15 +8082,15 @@
         "crest": "https://crests.football-data.org/67.png"
       },
       "score": {
-        "winner": "AWAY_TEAM",
+        "winner": null,
         "duration": "REGULAR",
         "fullTime": {
-          "home": 0,
-          "away": 1
+          "home": null,
+          "away": null
         },
         "halfTime": {
-          "home": 0,
-          "away": 1
+          "home": null,
+          "away": null
         }
       },
       "odds": {
@@ -8128,11 +8128,11 @@
       },
       "id": 560660,
       "utcDate": "2026-11-29T14:05:00Z",
-      "status": "FINISHED",
+      "status": "TIMED",
       "matchday": 12,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-11-29T19:25:04Z",
+      "lastUpdated": "2026-11-29T00:20:26Z",
       "homeTeam": {
         "id": 71,
         "name": "Sunderland AFC",
@@ -8148,15 +8148,15 @@
         "crest": "https://crests.football-data.org/73.png"
       },
       "score": {
-        "winner": "AWAY_TEAM",
+        "winner": null,
         "duration": "REGULAR",
         "fullTime": {
-          "home": 0,
-          "away": 2
+          "home": null,
+          "away": null
         },
         "halfTime": {
-          "home": 0,
-          "away": 1
+          "home": null,
+          "away": null
         }
       },
       "odds": {
@@ -8194,11 +8194,11 @@
       },
       "id": 560661,
       "utcDate": "2026-11-29T14:05:00Z",
-      "status": "FINISHED",
+      "status": "TIMED",
       "matchday": 12,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-11-29T19:25:04Z",
+      "lastUpdated": "2026-11-29T01:32:01Z",
       "homeTeam": {
         "id": 354,
         "name": "Crystal Palace FC",
@@ -8214,15 +8214,15 @@
         "crest": "https://crests.football-data.org/322.png"
       },
       "score": {
-        "winner": "AWAY_TEAM",
+        "winner": null,
         "duration": "REGULAR",
         "fullTime": {
-          "home": 2,
-          "away": 3
+          "home": null,
+          "away": null
         },
         "halfTime": {
-          "home": 0,
-          "away": 1
+          "home": null,
+          "away": null
         }
       },
       "odds": {
@@ -8260,11 +8260,11 @@
       },
       "id": 560654,
       "utcDate": "2026-11-29T16:30:00Z",
-      "status": "FINISHED",
+      "status": "TIMED",
       "matchday": 12,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-11-29T19:25:04Z",
+      "lastUpdated": "2026-11-29T00:20:26Z",
       "homeTeam": {
         "id": 57,
         "name": "Arsenal FC",
@@ -8280,15 +8280,15 @@
         "crest": "https://crests.football-data.org/65.png"
       },
       "score": {
-        "winner": "DRAW",
+        "winner": null,
         "duration": "REGULAR",
         "fullTime": {
-          "home": 2,
-          "away": 2
+          "home": null,
+          "away": null
         },
         "halfTime": {
-          "home": 1,
-          "away": 1
+          "home": null,
+          "away": null
         }
       },
       "odds": {
