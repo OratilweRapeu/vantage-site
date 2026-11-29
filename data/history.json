@@ -539,64 +539,64 @@
         "pts": 28
       },
       {
-        "n": "Liverpool FC",
-        "p": 2,
-        "pts": 24
-      },
-      {
         "n": "Brighton & Hove Albion FC",
-        "p": 3,
+        "p": 2,
         "pts": 22
       },
       {
         "n": "Manchester City FC",
+        "p": 3,
+        "pts": 22
+      },
+      {
+        "n": "Liverpool FC",
         "p": 4,
         "pts": 22
       },
       {
-        "n": "Brentford FC",
+        "n": "AFC Bournemouth",
         "p": 5,
-        "pts": 20
+        "pts": 21
       },
       {
-        "n": "Leeds United FC",
+        "n": "Brentford FC",
         "p": 6,
         "pts": 20
       },
       {
-        "n": "AFC Bournemouth",
+        "n": "Leeds United FC",
         "p": 7,
-        "pts": 18
-      },
-      {
-        "n": "Chelsea FC",
-        "p": 8,
-        "pts": 16
-      },
-      {
-        "n": "Everton FC",
-        "p": 9,
-        "pts": 16
+        "pts": 20
       },
       {
         "n": "Tottenham Hotspur FC",
-        "p": 10,
-        "pts": 15
-      },
-      {
-        "n": "Aston Villa FC",
-        "p": 11,
-        "pts": 15
+        "p": 8,
+        "pts": 18
       },
       {
         "n": "Hull City AFC",
-        "p": 12,
-        "pts": 14
+        "p": 9,
+        "pts": 17
+      },
+      {
+        "n": "Everton FC",
+        "p": 10,
+        "pts": 17
+      },
+      {
+        "n": "Chelsea FC",
+        "p": 11,
+        "pts": 16
       },
       {
         "n": "Newcastle United FC",
+        "p": 12,
+        "pts": 16
+      },
+      {
+        "n": "Aston Villa FC",
         "p": 13,
-        "pts": 13
+        "pts": 15
       },
       {
         "n": "Nottingham Forest FC",
