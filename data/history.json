@@ -536,15 +536,15 @@
       {
         "n": "Arsenal FC",
         "p": 1,
-        "pts": 28
-      },
-      {
-        "n": "Brighton & Hove Albion FC",
-        "p": 2,
-        "pts": 22
+        "pts": 29
       },
       {
         "n": "Manchester City FC",
+        "p": 2,
+        "pts": 23
+      },
+      {
+        "n": "Brighton & Hove Albion FC",
         "p": 3,
         "pts": 22
       },
