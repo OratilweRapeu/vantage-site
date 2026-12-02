@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T20:44:56+00:00",
+ "updated": "2026-12-02T14:14:06+00:00",
  "order": [
   "PL",
   "PD",
@@ -272,167 +272,140 @@
     }
    ],
    "results": {
-    "label": "Matchweek 12",
+    "label": "Matchweek 13",
     "fixtures": [
      {
       "home": {
-       "code": "NFO",
-       "name": "Nottingham"
-      },
-      "away": {
-       "code": "CHE",
-       "name": "Chelsea"
-      },
-      "kickoff": "2026-11-27T20:00:00Z",
-      "status": "FT",
-      "score": [
-       3,
-       2
-      ]
-     },
-     {
-      "home": {
-       "code": "LEE",
-       "name": "Leeds United"
-      },
-      "away": {
        "code": "COV",
        "name": "Coventry City"
       },
-      "kickoff": "2026-11-28T15:00:00Z",
+      "away": {
+       "code": "IPS",
+       "name": "Ipswich Town"
+      },
+      "kickoff": "2026-12-01T20:00:00Z",
       "status": "FT",
       "score": [
-       3,
+       2,
        0
       ]
      },
      {
       "home": {
-       "code": "MUN",
-       "name": "Man United"
-      },
-      "away": {
-       "code": "BRE",
-       "name": "Brentford"
-      },
-      "kickoff": "2026-11-28T15:00:00Z",
-      "status": "FT",
-      "score": [
-       0,
-       4
-      ]
-     },
-     {
-      "home": {
-       "code": "IPS",
-       "name": "Ipswich Town"
-      },
-      "away": {
-       "code": "AVL",
-       "name": "Aston Villa"
-      },
-      "kickoff": "2026-11-28T17:30:00Z",
-      "status": "FT",
-      "score": [
-       2,
-       2
-      ]
-     },
-     {
-      "home": {
-       "code": "EVE",
-       "name": "Everton"
-      },
-      "away": {
        "code": "LIV",
        "name": "Liverpool"
       },
-      "kickoff": "2026-11-29T12:00:00Z",
-      "status": "FT",
-      "score": [
-       1,
-       1
-      ]
-     },
-     {
-      "home": {
-       "code": "FUL",
-       "name": "Fulham"
-      },
       "away": {
-       "code": "BOU",
-       "name": "Bournemouth"
-      },
-      "kickoff": "2026-11-29T14:05:00Z",
-      "status": "FT",
-      "score": [
-       1,
-       2
-      ]
-     },
-     {
-      "home": {
-       "code": "BHA",
-       "name": "Brighton Hove"
-      },
-      "away": {
-       "code": "NEW",
-       "name": "Newcastle"
-      },
-      "kickoff": "2026-11-29T14:05:00Z",
-      "status": "FT",
-      "score": [
-       0,
-       1
-      ]
-     },
-     {
-      "home": {
        "code": "SUN",
        "name": "Sunderland"
       },
-      "away": {
-       "code": "TOT",
-       "name": "Tottenham"
-      },
-      "kickoff": "2026-11-29T14:05:00Z",
-      "status": "FT",
-      "score": [
-       0,
-       2
-      ]
+      "kickoff": "2026-12-02T19:30:00Z",
+      "status": "SCHEDULED",
+      "score": null
      },
      {
       "home": {
-       "code": "CRY",
-       "name": "Crystal Palace"
-      },
-      "away": {
        "code": "HUL",
        "name": "Hull City"
       },
-      "kickoff": "2026-11-29T14:05:00Z",
-      "status": "FT",
-      "score": [
-       2,
-       3
-      ]
+      "away": {
+       "code": "NFO",
+       "name": "Nottingham"
+      },
+      "kickoff": "2026-12-02T19:30:00Z",
+      "status": "SCHEDULED",
+      "score": null
      },
      {
       "home": {
-       "code": "ARS",
-       "name": "Arsenal"
+       "code": "CHE",
+       "name": "Chelsea"
       },
       "away": {
+       "code": "CRY",
+       "name": "Crystal Palace"
+      },
+      "kickoff": "2026-12-02T19:30:00Z",
+      "status": "SCHEDULED",
+      "score": null
+     },
+     {
+      "home": {
        "code": "MCI",
        "name": "Man City"
       },
-      "kickoff": "2026-11-29T16:30:00Z",
-      "status": "FT",
-      "score": [
-       2,
-       2
-      ]
+      "away": {
+       "code": "LEE",
+       "name": "Leeds United"
+      },
+      "kickoff": "2026-12-02T19:30:00Z",
+      "status": "SCHEDULED",
+      "score": null
+     },
+     {
+      "home": {
+       "code": "AVL",
+       "name": "Aston Villa"
+      },
+      "away": {
+       "code": "EVE",
+       "name": "Everton"
+      },
+      "kickoff": "2026-12-02T20:15:00Z",
+      "status": "SCHEDULED",
+      "score": null
+     },
+     {
+      "home": {
+       "code": "BRE",
+       "name": "Brentford"
+      },
+      "away": {
+       "code": "ARS",
+       "name": "Arsenal"
+      },
+      "kickoff": "2026-12-02T20:15:00Z",
+      "status": "SCHEDULED",
+      "score": null
+     },
+     {
+      "home": {
+       "code": "NEW",
+       "name": "Newcastle"
+      },
+      "away": {
+       "code": "MUN",
+       "name": "Man United"
+      },
+      "kickoff": "2026-12-02T20:15:00Z",
+      "status": "SCHEDULED",
+      "score": null
+     },
+     {
+      "home": {
+       "code": "BOU",
+       "name": "Bournemouth"
+      },
+      "away": {
+       "code": "BHA",
+       "name": "Brighton Hove"
+      },
+      "kickoff": "2026-12-02T20:15:00Z",
+      "status": "SCHEDULED",
+      "score": null
+     },
+     {
+      "home": {
+       "code": "TOT",
+       "name": "Tottenham"
+      },
+      "away": {
+       "code": "FUL",
+       "name": "Fulham"
+      },
+      "kickoff": "2026-12-03T20:00:00Z",
+      "status": "SCHEDULED",
+      "score": null
      }
     ]
    }
