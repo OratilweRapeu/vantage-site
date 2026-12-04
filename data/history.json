@@ -637,7 +637,7 @@
   },
   {
     "md": 13,
-    "date": "2026-12-03",
+    "date": "2026-12-04",
     "t": [
       {
         "n": "Arsenal FC",
@@ -675,22 +675,22 @@
         "pts": 20
       },
       {
-        "n": "Chelsea FC",
+        "n": "Tottenham Hotspur FC",
         "p": 8,
         "pts": 19
       },
       {
-        "n": "Newcastle United FC",
+        "n": "Chelsea FC",
         "p": 9,
         "pts": 19
       },
       {
-        "n": "Hull City AFC",
+        "n": "Newcastle United FC",
         "p": 10,
-        "pts": 18
+        "pts": 19
       },
       {
-        "n": "Tottenham Hotspur FC",
+        "n": "Hull City AFC",
         "p": 11,
         "pts": 18
       },
@@ -715,14 +715,14 @@
         "pts": 13
       },
       {
-        "n": "Ipswich Town FC",
+        "n": "Fulham FC",
         "p": 16,
         "pts": 12
       },
       {
-        "n": "Fulham FC",
+        "n": "Ipswich Town FC",
         "p": 17,
-        "pts": 11
+        "pts": 12
       },
       {
         "n": "Sunderland AFC",
