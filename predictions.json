@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T16:44:00+00:00",
+ "updated": "2026-12-04T09:04:16+00:00",
  "order": [
   "PL",
   "PD",
@@ -10,84 +10,109 @@
    "name": "Premier League",
    "kind": "league",
    "season": "2026/27",
-   "label": "Matchweek 13",
-   "featured": 7,
+   "label": "Matchweek 14",
+   "featured": 1,
    "model": {
     "type": "opponent-adjusted Poisson",
     "shrink": 8.0,
     "season_decay": 0.5,
     "rho": -0.08,
-    "matches_used": 500
+    "matches_used": 510
    },
    "fixtures": [
     {
      "home": {
+      "code": "CHE",
+      "name": "Chelsea"
+     },
+     "away": {
+      "code": "LIV",
+      "name": "Liverpool"
+     },
+     "kickoff": "2026-12-05T12:30:00Z",
+     "pct": [
+      38,
+      25,
+      37
+     ],
+     "xg": [
+      1.64,
+      1.6
+     ],
+     "likeliest": {
+      "h": 1,
+      "a": 1,
+      "p": 0.111
+     }
+    },
+    {
+     "home": {
+      "code": "MUN",
+      "name": "Man United"
+     },
+     "away": {
       "code": "COV",
       "name": "Coventry City"
+     },
+     "kickoff": "2026-12-05T15:00:00Z",
+     "pct": [
+      57,
+      22,
+      21
+     ],
+     "xg": [
+      2.17,
+      1.28
+     ],
+     "likeliest": {
+      "h": 2,
+      "a": 1,
+      "p": 0.096
+     }
+    },
+    {
+     "home": {
+      "code": "LEE",
+      "name": "Leeds United"
      },
      "away": {
       "code": "IPS",
       "name": "Ipswich Town"
      },
-     "kickoff": "2026-12-01T20:00:00Z",
+     "kickoff": "2026-12-05T15:00:00Z",
      "pct": [
-      41,
+      57,
       24,
-      35
+      19
      ],
      "xg": [
-      1.8,
-      1.65
+      1.93,
+      1.03
      ],
      "likeliest": {
       "h": 1,
       "a": 1,
-      "p": 0.102
+      "p": 0.111
      }
     },
     {
      "home": {
-      "code": "LIV",
-      "name": "Liverpool"
+      "code": "BOU",
+      "name": "Bournemouth"
      },
      "away": {
-      "code": "SUN",
-      "name": "Sunderland"
-     },
-     "kickoff": "2026-12-02T19:30:00Z",
-     "pct": [
-      59,
-      25,
-      16
-     ],
-     "xg": [
-      1.72,
-      0.79
-     ],
-     "likeliest": {
-      "h": 1,
-      "a": 0,
-      "p": 0.131
-     }
-    },
-    {
-     "home": {
       "code": "HUL",
       "name": "Hull City"
      },
-     "away": {
-      "code": "NFO",
-      "name": "Nottingham"
-     },
-     "kickoff": "2026-12-02T19:30:00Z",
+     "kickoff": "2026-12-05T15:00:00Z",
      "pct": [
-      48,
-      29,
-      23
+      44,
+      28,
+      28
      ],
      "xg": [
-      1.4,
-      0.88
+      1.43,
+      1.08
      ],
      "likeliest": {
       "h": 1,
@@ -97,77 +122,52 @@
     },
     {
      "home": {
-      "code": "CHE",
-      "name": "Chelsea"
+      "code": "AVL",
+      "name": "Aston Villa"
      },
      "away": {
       "code": "CRY",
       "name": "Crystal Palace"
      },
-     "kickoff": "2026-12-02T19:30:00Z",
+     "kickoff": "2026-12-05T15:00:00Z",
      "pct": [
-      62,
-      20,
+      59,
+      23,
       18
      ],
      "xg": [
-      2.29,
-      1.17
-     ],
-     "likeliest": {
-      "h": 2,
-      "a": 1,
-      "p": 0.097
-     }
-    },
-    {
-     "home": {
-      "code": "MCI",
-      "name": "Man City"
-     },
-     "away": {
-      "code": "LEE",
-      "name": "Leeds United"
-     },
-     "kickoff": "2026-12-02T19:30:00Z",
-     "pct": [
-      57,
-      24,
-      19
-     ],
-     "xg": [
-      1.84,
-      0.96
+      2.02,
+      1.03
      ],
      "likeliest": {
       "h": 1,
       "a": 1,
-      "p": 0.116
+      "p": 0.106
      }
     },
     {
      "home": {
-      "code": "AVL",
-      "name": "Aston Villa"
+      "code": "NFO",
+      "name": "Nottingham"
      },
      "away": {
-      "code": "EVE",
-      "name": "Everton"
+      "code": "BHA",
+      "name": "Brighton Hove"
      },
-     "kickoff": "2026-12-02T20:15:00Z",
+     "kickoff": "2026-12-05T17:30:00Z",
      "pct": [
-      46,
       28,
-      26
+      29,
+      43
      ],
      "xg": [
-      1.48,
-      1.05
+      1.03,
+      1.35
      ],
      "likeliest": {
       "h": 1,
       "a": 1,
-      "p": 0.134
+      "p": 0.139
      }
     },
     {
@@ -176,23 +176,23 @@
       "name": "Brentford"
      },
      "away": {
-      "code": "ARS",
-      "name": "Arsenal"
+      "code": "MCI",
+      "name": "Man City"
      },
-     "kickoff": "2026-12-02T20:15:00Z",
+     "kickoff": "2026-12-05T20:00:00Z",
      "pct": [
-      30,
-      29,
-      41
+      37,
+      26,
+      37
      ],
      "xg": [
-      1.08,
-      1.32
+      1.46,
+      1.47
      ],
      "likeliest": {
       "h": 1,
       "a": 1,
-      "p": 0.14
+      "p": 0.124
      }
     },
     {
@@ -201,48 +201,48 @@
       "name": "Newcastle"
      },
      "away": {
-      "code": "MUN",
-      "name": "Man United"
+      "code": "SUN",
+      "name": "Sunderland"
      },
-     "kickoff": "2026-12-02T20:15:00Z",
+     "kickoff": "2026-12-06T14:00:00Z",
      "pct": [
-      46,
-      24,
-      30
+      50,
+      28,
+      22
      ],
      "xg": [
-      1.81,
-      1.45
+      1.54,
+      0.95
      ],
      "likeliest": {
       "h": 1,
       "a": 1,
-      "p": 0.109
+      "p": 0.131
      }
     },
     {
      "home": {
-      "code": "BOU",
-      "name": "Bournemouth"
+      "code": "EVE",
+      "name": "Everton"
      },
      "away": {
-      "code": "BHA",
-      "name": "Brighton Hove"
+      "code": "FUL",
+      "name": "Fulham"
      },
-     "kickoff": "2026-12-02T20:15:00Z",
+     "kickoff": "2026-12-06T14:00:00Z",
      "pct": [
-      36,
-      27,
-      37
+      42,
+      31,
+      27
      ],
      "xg": [
-      1.37,
-      1.41
+      1.24,
+      0.95
      ],
      "likeliest": {
       "h": 1,
       "a": 1,
-      "p": 0.13
+      "p": 0.142
      }
     },
     {
@@ -251,23 +251,23 @@
       "name": "Tottenham"
      },
      "away": {
-      "code": "FUL",
-      "name": "Fulham"
+      "code": "ARS",
+      "name": "Arsenal"
      },
-     "kickoff": "2026-12-03T20:00:00Z",
+     "kickoff": "2026-12-06T16:30:00Z",
      "pct": [
-      42,
-      31,
-      27
+      21,
+      29,
+      50
      ],
      "xg": [
-      1.26,
-      0.95
+      0.81,
+      1.39
      ],
      "likeliest": {
-      "h": 1,
+      "h": 0,
       "a": 1,
-      "p": 0.142
+      "p": 0.144
      }
     }
    ],
@@ -428,8 +428,11 @@
        "name": "Fulham"
       },
       "kickoff": "2026-12-03T20:00:00Z",
-      "status": "SCHEDULED",
-      "score": null
+      "status": "FT",
+      "score": [
+       1,
+       1
+      ]
      }
     ]
    }
