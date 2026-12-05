@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T09:20:09Z",
+  "updated": "2026-12-05T12:29:24Z",
   "table": [
     {
       "position": 1,
@@ -9020,7 +9020,14 @@
       "odds": {
         "msg": "Activate Odds-Package in User-Panel to retrieve odds."
       },
-      "referees": []
+      "referees": [
+        {
+          "id": 11430,
+          "name": "Simon Hooper",
+          "type": "REFEREE",
+          "nationality": "England"
+        }
+      ]
     },
     {
       "area": {
