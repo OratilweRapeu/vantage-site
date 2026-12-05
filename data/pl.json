@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T18:15:19Z",
+  "updated": "2026-12-05T20:50:10Z",
   "table": [
     {
       "position": 1,
@@ -29,12 +29,12 @@
         "tla": "MCI",
         "crest": "https://crests.football-data.org/65.png"
       },
-      "playedGames": 13,
+      "playedGames": 14,
       "form": null,
       "won": 8,
-      "draw": 2,
+      "draw": 3,
       "lost": 3,
-      "points": 26,
+      "points": 27,
       "goalsFor": 26,
       "goalsAgainst": 16,
       "goalDifference": 10
@@ -99,6 +99,25 @@
     {
       "position": 6,
       "team": {
+        "id": 402,
+        "name": "Brentford FC",
+        "shortName": "Brentford",
+        "tla": "BRE",
+        "crest": "https://crests.football-data.org/402.png"
+      },
+      "playedGames": 14,
+      "form": null,
+      "won": 5,
+      "draw": 7,
+      "lost": 2,
+      "points": 22,
+      "goalsFor": 25,
+      "goalsAgainst": 12,
+      "goalDifference": 13
+    },
+    {
+      "position": 7,
+      "team": {
         "id": 61,
         "name": "Chelsea FC",
         "shortName": "Chelsea",
@@ -116,7 +135,7 @@
       "goalDifference": 3
     },
     {
-      "position": 7,
+      "position": 8,
       "team": {
         "id": 1044,
         "name": "AFC Bournemouth",
@@ -133,25 +152,6 @@
       "goalsFor": 20,
       "goalsAgainst": 17,
       "goalDifference": 3
-    },
-    {
-      "position": 8,
-      "team": {
-        "id": 402,
-        "name": "Brentford FC",
-        "shortName": "Brentford",
-        "tla": "BRE",
-        "crest": "https://crests.football-data.org/402.png"
-      },
-      "playedGames": 13,
-      "form": null,
-      "won": 5,
-      "draw": 6,
-      "lost": 2,
-      "points": 21,
-      "goalsFor": 25,
-      "goalsAgainst": 12,
-      "goalDifference": 13
     },
     {
       "position": 9,
@@ -9250,11 +9250,11 @@
       },
       "id": 560673,
       "utcDate": "2026-12-05T16:35:00Z",
-      "status": "IN_PLAY",
+      "status": "FINISHED",
       "matchday": 14,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-05T18:14:03Z",
+      "lastUpdated": "2026-12-05T18:38:35Z",
       "homeTeam": {
         "id": 66,
         "name": "Manchester United FC",
@@ -9316,11 +9316,11 @@
       },
       "id": 560680,
       "utcDate": "2026-12-05T17:30:00Z",
-      "status": "IN_PLAY",
+      "status": "FINISHED",
       "matchday": 14,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-05T18:14:35Z",
+      "lastUpdated": "2026-12-05T19:28:11Z",
       "homeTeam": {
         "id": 351,
         "name": "Nottingham Forest FC",
@@ -9343,8 +9343,8 @@
           "away": 0
         },
         "halfTime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 0
         }
       },
       "odds": {
@@ -9382,11 +9382,11 @@
       },
       "id": 560677,
       "utcDate": "2026-12-05T20:00:00Z",
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "matchday": 14,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-05T00:20:29Z",
+      "lastUpdated": "2026-12-05T20:48:43Z",
       "homeTeam": {
         "id": 402,
         "name": "Brentford FC",
@@ -9402,11 +9402,11 @@
         "crest": "https://crests.football-data.org/65.png"
       },
       "score": {
-        "winner": null,
+        "winner": "DRAW",
         "duration": "REGULAR",
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 0
         },
         "halfTime": {
           "home": null,
