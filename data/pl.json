@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T16:40:38Z",
+  "updated": "2026-12-06T19:05:47Z",
   "table": [
     {
       "position": 1,
@@ -16,8 +16,8 @@
       "draw": 4,
       "lost": 1,
       "points": 31,
-      "goalsFor": 20,
-      "goalsAgainst": 10,
+      "goalsFor": 21,
+      "goalsAgainst": 11,
       "goalDifference": 10
     },
     {
@@ -187,8 +187,8 @@
       "draw": 5,
       "lost": 4,
       "points": 20,
-      "goalsFor": 15,
-      "goalsAgainst": 12,
+      "goalsFor": 16,
+      "goalsAgainst": 13,
       "goalDifference": 3
     },
     {
@@ -9580,11 +9580,11 @@
       },
       "id": 560672,
       "utcDate": "2026-12-06T16:30:00Z",
-      "status": "IN_PLAY",
+      "status": "FINISHED",
       "matchday": 14,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-06T16:39:07Z",
+      "lastUpdated": "2026-12-06T18:27:55Z",
       "homeTeam": {
         "id": 73,
         "name": "Tottenham Hotspur FC",
@@ -9603,12 +9603,12 @@
         "winner": "DRAW",
         "duration": "REGULAR",
         "fullTime": {
-          "home": 0,
-          "away": 0
+          "home": 1,
+          "away": 1
         },
         "halfTime": {
-          "home": null,
-          "away": null
+          "home": 1,
+          "away": 0
         }
       },
       "odds": {
