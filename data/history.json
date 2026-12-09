@@ -846,5 +846,111 @@
         "pts": 8
       }
     ]
+  },
+  {
+    "md": 15,
+    "date": "2026-12-09",
+    "t": [
+      {
+        "n": "Arsenal FC",
+        "p": 1,
+        "pts": 31
+      },
+      {
+        "n": "Manchester City FC",
+        "p": 2,
+        "pts": 27
+      },
+      {
+        "n": "Liverpool FC",
+        "p": 3,
+        "pts": 25
+      },
+      {
+        "n": "Brighton & Hove Albion FC",
+        "p": 4,
+        "pts": 24
+      },
+      {
+        "n": "Leeds United FC",
+        "p": 5,
+        "pts": 23
+      },
+      {
+        "n": "Brentford FC",
+        "p": 6,
+        "pts": 22
+      },
+      {
+        "n": "Chelsea FC",
+        "p": 7,
+        "pts": 22
+      },
+      {
+        "n": "AFC Bournemouth",
+        "p": 8,
+        "pts": 22
+      },
+      {
+        "n": "Hull City AFC",
+        "p": 9,
+        "pts": 21
+      },
+      {
+        "n": "Tottenham Hotspur FC",
+        "p": 10,
+        "pts": 20
+      },
+      {
+        "n": "Aston Villa FC",
+        "p": 11,
+        "pts": 19
+      },
+      {
+        "n": "Newcastle United FC",
+        "p": 12,
+        "pts": 19
+      },
+      {
+        "n": "Everton FC",
+        "p": 13,
+        "pts": 18
+      },
+      {
+        "n": "Coventry City FC",
+        "p": 14,
+        "pts": 15
+      },
+      {
+        "n": "Nottingham Forest FC",
+        "p": 15,
+        "pts": 14
+      },
+      {
+        "n": "Fulham FC",
+        "p": 16,
+        "pts": 13
+      },
+      {
+        "n": "Ipswich Town FC",
+        "p": 17,
+        "pts": 12
+      },
+      {
+        "n": "Sunderland AFC",
+        "p": 18,
+        "pts": 12
+      },
+      {
+        "n": "Manchester United FC",
+        "p": 19,
+        "pts": 11
+      },
+      {
+        "n": "Crystal Palace FC",
+        "p": 20,
+        "pts": 8
+      }
+    ]
   }
 ]
