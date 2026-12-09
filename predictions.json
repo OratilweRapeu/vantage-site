@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T23:00:13+00:00",
+ "updated": "2026-12-09T01:58:38+00:00",
  "order": [
   "PL",
   "PD",
@@ -1331,82 +1331,66 @@
     }
    ],
    "results": {
-    "label": "League phase · Matchday 5",
+    "label": "League phase · Matchday 6",
     "fixtures": [
      {
       "home": {
-       "code": "GAL",
-       "name": "Galatasaray"
+       "code": "VIL",
+       "name": "Villarreal"
       },
       "away": {
-       "code": "AVL",
-       "name": "Aston Villa"
+       "code": "SAB",
+       "name": "Sabah FK"
       },
-      "kickoff": "2026-11-24T17:45:00Z",
+      "kickoff": "2026-12-08T17:45:00Z",
       "status": "FT",
       "score": [
-       1,
-       0
-      ]
-     },
-     {
-      "home": {
-       "code": "FK",
-       "name": "Bodø/Glimt"
-      },
-      "away": {
-       "code": "LIN",
-       "name": "LASK"
-      },
-      "kickoff": "2026-11-24T17:45:00Z",
-      "status": "FT",
-      "score": [
-       1,
-       0
-      ]
-     },
-     {
-      "home": {
-       "code": "RMA",
-       "name": "Real Madrid"
-      },
-      "away": {
-       "code": "PSV",
-       "name": "PSV"
-      },
-      "kickoff": "2026-11-24T20:00:00Z",
-      "status": "FT",
-      "score": [
-       5,
-       1
-      ]
-     },
-     {
-      "home": {
-       "code": "MCI",
-       "name": "Man City"
-      },
-      "away": {
-       "code": "NAP",
-       "name": "Napoli"
-      },
-      "kickoff": "2026-11-24T20:00:00Z",
-      "status": "FT",
-      "score": [
-       2,
+       4,
        2
       ]
      },
      {
       "home": {
-       "code": "ARS",
-       "name": "Arsenal"
+       "code": "VIK",
+       "name": "Viking"
       },
       "away": {
-       "code": "BVB",
-       "name": "Dortmund"
+       "code": "FEY",
+       "name": "Feyenoord"
       },
-      "kickoff": "2026-11-24T20:00:00Z",
+      "kickoff": "2026-12-08T17:45:00Z",
+      "status": "FT",
+      "score": [
+       3,
+       2
+      ]
+     },
+     {
+      "home": {
+       "code": "BAR",
+       "name": "Barça"
+      },
+      "away": {
+       "code": "MCI",
+       "name": "Man City"
+      },
+      "kickoff": "2026-12-08T20:00:00Z",
+      "status": "FT",
+      "score": [
+       2,
+       1
+      ]
+     },
+     {
+      "home": {
+       "code": "AVL",
+       "name": "Aston Villa"
+      },
+      "away": {
+       "code": "PSG",
+       "name": "PSG"
+      },
+      "kickoff": "2026-12-08T20:00:00Z",
       "status": "FT",
       "score": [
        1,
@@ -1415,19 +1399,96 @@
      },
      {
       "home": {
-       "code": "FEY",
-       "name": "Feyenoord"
+       "code": "BAY",
+       "name": "Bayern"
       },
       "away": {
-       "code": "FCP",
-       "name": "Porto"
+       "code": "SLP",
+       "name": "Slavia Praha"
       },
-      "kickoff": "2026-11-24T20:00:00Z",
+      "kickoff": "2026-12-08T20:00:00Z",
+      "status": "FT",
+      "score": [
+       3,
+       5
+      ]
+     },
+     {
+      "home": {
+       "code": "NAP",
+       "name": "Napoli"
+      },
+      "away": {
+       "code": "BRU",
+       "name": "Club Brugge"
+      },
+      "kickoff": "2026-12-08T20:00:00Z",
+      "status": "FT",
+      "score": [
+       2,
+       1
+      ]
+     },
+     {
+      "home": {
+       "code": "ROM",
+       "name": "Roma"
+      },
+      "away": {
+       "code": "SPO",
+       "name": "Sporting CP"
+      },
+      "kickoff": "2026-12-08T20:00:00Z",
       "status": "FT",
       "score": [
        0,
+       0
+      ]
+     },
+     {
+      "home": {
+       "code": "MUN",
+       "name": "Man United"
+      },
+      "away": {
+       "code": "RBL",
+       "name": "RB Leipzig"
+      },
+      "kickoff": "2026-12-08T20:00:00Z",
+      "status": "FT",
+      "score": [
+       1,
        1
       ]
+     },
+     {
+      "home": {
+       "code": "AEK",
+       "name": "PAE AEK"
+      },
+      "away": {
+       "code": "GAL",
+       "name": "Galatasaray"
+      },
+      "kickoff": "2026-12-08T20:00:00Z",
+      "status": "FT",
+      "score": [
+       3,
+       3
+      ]
+     },
+     {
+      "home": {
+       "code": "BET",
+       "name": "Real Betis"
+      },
+      "away": {
+       "code": "COM",
+       "name": "Como 1907"
+      },
+      "kickoff": "2026-12-09T17:45:00Z",
+      "status": "SCHEDULED",
+      "score": null
      },
      {
       "home": {
@@ -1435,191 +1496,103 @@
        "name": "Sl. Bratislava"
       },
       "away": {
-       "code": "BET",
-       "name": "Real Betis"
+       "code": "SHD",
+       "name": "Shaktar"
       },
-      "kickoff": "2026-11-24T20:00:00Z",
-      "status": "FT",
-      "score": [
-       0,
-       2
-      ]
+      "kickoff": "2026-12-09T17:45:00Z",
+      "status": "SCHEDULED",
+      "score": null
      },
      {
       "home": {
-       "code": "RBL",
-       "name": "RB Leipzig"
+       "code": "ARS",
+       "name": "Arsenal"
       },
       "away": {
-       "code": "RCL",
-       "name": "RC Lens"
+       "code": "RMA",
+       "name": "Real Madrid"
       },
-      "kickoff": "2026-11-24T20:00:00Z",
-      "status": "FT",
-      "score": [
-       3,
-       1
-      ]
+      "kickoff": "2026-12-09T20:00:00Z",
+      "status": "SCHEDULED",
+      "score": null
      },
      {
       "home": {
-       "code": "COM",
-       "name": "Como 1907"
+       "code": "BVB",
+       "name": "Dortmund"
       },
       "away": {
-       "code": "AEK",
-       "name": "PAE AEK"
-      },
-      "kickoff": "2026-11-24T20:00:00Z",
-      "status": "FT",
-      "score": [
-       1,
-       0
-      ]
-     },
-     {
-      "home": {
-       "code": "SAB",
-       "name": "Sabah FK"
-      },
-      "away": {
-       "code": "BAR",
-       "name": "Barça"
-      },
-      "kickoff": "2026-11-25T17:45:00Z",
-      "status": "FT",
-      "score": [
-       1,
-       4
-      ]
-     },
-     {
-      "home": {
-       "code": "SLP",
-       "name": "Slavia Praha"
-      },
-      "away": {
-       "code": "VIL",
-       "name": "Villarreal"
-      },
-      "kickoff": "2026-11-25T17:45:00Z",
-      "status": "FT",
-      "score": [
-       0,
-       1
-      ]
-     },
-     {
-      "home": {
        "code": "INT",
        "name": "Inter"
       },
-      "away": {
-       "code": "VFB",
-       "name": "Stuttgart"
-      },
-      "kickoff": "2026-11-25T20:00:00Z",
-      "status": "FT",
-      "score": [
-       2,
-       0
-      ]
+      "kickoff": "2026-12-09T20:00:00Z",
+      "status": "SCHEDULED",
+      "score": null
      },
      {
       "home": {
+       "code": "PSV",
+       "name": "PSV"
+      },
+      "away": {
        "code": "ATL",
        "name": "Atleti"
       },
-      "away": {
-       "code": "VIK",
-       "name": "Viking"
-      },
-      "kickoff": "2026-11-25T20:00:00Z",
-      "status": "FT",
-      "score": [
-       2,
-       0
-      ]
+      "kickoff": "2026-12-09T20:00:00Z",
+      "status": "SCHEDULED",
+      "score": null
      },
      {
       "home": {
-       "code": "PSG",
-       "name": "PSG"
-      },
-      "away": {
-       "code": "ROM",
-       "name": "Roma"
-      },
-      "kickoff": "2026-11-25T20:00:00Z",
-      "status": "FT",
-      "score": [
-       2,
-       2
-      ]
-     },
-     {
-      "home": {
-       "code": "BRU",
-       "name": "Club Brugge"
-      },
-      "away": {
        "code": "LIV",
        "name": "Liverpool"
       },
-      "kickoff": "2026-11-25T20:00:00Z",
-      "status": "FT",
-      "score": [
-       0,
-       3
-      ]
+      "away": {
+       "code": "FCP",
+       "name": "Porto"
+      },
+      "kickoff": "2026-12-09T20:00:00Z",
+      "status": "SCHEDULED",
+      "score": null
      },
      {
       "home": {
-       "code": "LIL",
-       "name": "Lille"
+       "code": "RCL",
+       "name": "RC Lens"
       },
       "away": {
-       "code": "BAY",
-       "name": "Bayern"
+       "code": "FK",
+       "name": "Bodø/Glimt"
       },
-      "kickoff": "2026-11-25T20:00:00Z",
-      "status": "FT",
-      "score": [
-       2,
-       1
-      ]
+      "kickoff": "2026-12-09T20:00:00Z",
+      "status": "SCHEDULED",
+      "score": null
      },
      {
       "home": {
-       "code": "SPO",
-       "name": "Sporting CP"
-      },
-      "away": {
-       "code": "MUN",
-       "name": "Man United"
-      },
-      "kickoff": "2026-11-25T20:00:00Z",
-      "status": "FT",
-      "score": [
-       2,
-       2
-      ]
-     },
-     {
-      "home": {
-       "code": "SHD",
-       "name": "Shaktar"
+       "code": "LIN",
+       "name": "LASK"
       },
       "away": {
        "code": "FEN",
        "name": "Fenerbahçe"
       },
-      "kickoff": "2026-11-25T20:00:00Z",
-      "status": "FT",
-      "score": [
-       0,
-       1
-      ]
+      "kickoff": "2026-12-09T20:00:00Z",
+      "status": "SCHEDULED",
+      "score": null
+     },
+     {
+      "home": {
+       "code": "VFB",
+       "name": "Stuttgart"
+      },
+      "away": {
+       "code": "LIL",
+       "name": "Lille"
+      },
+      "kickoff": "2026-12-09T20:00:00Z",
+      "status": "SCHEDULED",
+      "score": null
      }
     ]
    }
