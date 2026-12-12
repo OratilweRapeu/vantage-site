@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T03:57:19+00:00",
+ "updated": "2026-12-12T19:11:06+00:00",
  "order": [
   "PL",
   "PD",
@@ -715,11 +715,8 @@
        "name": "Sevilla FC"
       },
       "kickoff": "2026-12-11T20:00:00Z",
-      "status": "FT",
-      "score": [
-       0,
-       0
-      ]
+      "status": "SCHEDULED",
+      "score": null
      },
      {
       "home": {
@@ -731,8 +728,11 @@
        "name": "Alavés"
       },
       "kickoff": "2026-12-12T13:00:00Z",
-      "status": "SCHEDULED",
-      "score": null
+      "status": "FT",
+      "score": [
+       3,
+       3
+      ]
      },
      {
       "home": {
@@ -744,8 +744,11 @@
        "name": "Rayo Vallecano"
       },
       "kickoff": "2026-12-12T15:15:00Z",
-      "status": "SCHEDULED",
-      "score": null
+      "status": "FT",
+      "score": [
+       2,
+       0
+      ]
      },
      {
       "home": {
@@ -757,8 +760,11 @@
        "name": "Barça"
       },
       "kickoff": "2026-12-12T17:30:00Z",
-      "status": "SCHEDULED",
-      "score": null
+      "status": "LIVE",
+      "score": [
+       0,
+       3
+      ]
      },
      {
       "home": {
