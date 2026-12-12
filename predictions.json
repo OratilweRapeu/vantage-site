@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T05:07:57+00:00",
+ "updated": "2026-12-12T03:57:19+00:00",
  "order": [
   "PL",
   "PD",
@@ -703,63 +703,60 @@
     }
    ],
    "results": {
-    "label": "Matchweek 23",
+    "label": "Matchweek 16",
     "fixtures": [
      {
       "home": {
-       "code": "RSO",
-       "name": "Real Sociedad"
+       "code": "ELC",
+       "name": "Elche"
       },
       "away": {
-       "code": "RMA",
-       "name": "Real Madrid"
+       "code": "SEV",
+       "name": "Sevilla FC"
       },
-      "kickoff": "2026-12-02T18:00:00Z",
+      "kickoff": "2026-12-11T20:00:00Z",
       "status": "FT",
       "score": [
        0,
-       4
+       0
       ]
      },
      {
       "home": {
-       "code": "BAR",
-       "name": "Barça"
+       "code": "LEV",
+       "name": "Levante"
       },
       "away": {
-       "code": "ATL",
-       "name": "Atleti"
+       "code": "ALA",
+       "name": "Alavés"
       },
-      "kickoff": "2026-12-02T20:30:00Z",
-      "status": "FT",
-      "score": [
-       2,
-       1
-      ]
-     },
-     {
-      "home": {
-       "code": "ATH",
-       "name": "Athletic"
-      },
-      "away": {
-       "code": "OSA",
-       "name": "Osasuna"
-      },
-      "kickoff": "2027-02-07T00:00:00Z",
+      "kickoff": "2026-12-12T13:00:00Z",
       "status": "SCHEDULED",
       "score": null
      },
      {
       "home": {
-       "code": "ALA",
-       "name": "Alavés"
+       "code": "VIL",
+       "name": "Villarreal"
       },
       "away": {
-       "code": "CEL",
-       "name": "Celta"
+       "code": "RAY",
+       "name": "Rayo Vallecano"
       },
-      "kickoff": "2027-02-07T00:00:00Z",
+      "kickoff": "2026-12-12T15:15:00Z",
+      "status": "SCHEDULED",
+      "score": null
+     },
+     {
+      "home": {
+       "code": "MAL",
+       "name": "Málaga"
+      },
+      "away": {
+       "code": "BAR",
+       "name": "Barça"
+      },
+      "kickoff": "2026-12-12T17:30:00Z",
       "status": "SCHEDULED",
       "score": null
      },
@@ -769,49 +766,23 @@
        "name": "Real Betis"
       },
       "away": {
-       "code": "SEV",
-       "name": "Sevilla FC"
+       "code": "SAN",
+       "name": "Santander"
       },
-      "kickoff": "2027-02-07T00:00:00Z",
+      "kickoff": "2026-12-12T20:00:00Z",
       "status": "SCHEDULED",
       "score": null
      },
      {
       "home": {
-       "code": "ELC",
-       "name": "Elche"
+       "code": "ATL",
+       "name": "Atleti"
       },
       "away": {
-       "code": "LEV",
-       "name": "Levante"
+       "code": "VAL",
+       "name": "Valencia"
       },
-      "kickoff": "2027-02-07T00:00:00Z",
-      "status": "SCHEDULED",
-      "score": null
-     },
-     {
-      "home": {
-       "code": "ESP",
-       "name": "Espanyol"
-      },
-      "away": {
-       "code": "RAY",
-       "name": "Rayo Vallecano"
-      },
-      "kickoff": "2027-02-07T00:00:00Z",
-      "status": "SCHEDULED",
-      "score": null
-     },
-     {
-      "home": {
-       "code": "GET",
-       "name": "Getafe"
-      },
-      "away": {
-       "code": "VIL",
-       "name": "Villarreal"
-      },
-      "kickoff": "2027-02-07T00:00:00Z",
+      "kickoff": "2026-12-13T13:00:00Z",
       "status": "SCHEDULED",
       "score": null
      },
@@ -821,23 +792,49 @@
        "name": "Deportivo"
       },
       "away": {
-       "code": "MAL",
-       "name": "Málaga"
+       "code": "ATH",
+       "name": "Athletic"
       },
-      "kickoff": "2027-02-07T00:00:00Z",
+      "kickoff": "2026-12-13T15:15:00Z",
       "status": "SCHEDULED",
       "score": null
      },
      {
       "home": {
-       "code": "VAL",
-       "name": "Valencia"
+       "code": "RSO",
+       "name": "Real Sociedad"
       },
       "away": {
-       "code": "SAN",
-       "name": "Santander"
+       "code": "GET",
+       "name": "Getafe"
       },
-      "kickoff": "2027-02-07T00:00:00Z",
+      "kickoff": "2026-12-13T17:30:00Z",
+      "status": "SCHEDULED",
+      "score": null
+     },
+     {
+      "home": {
+       "code": "RMA",
+       "name": "Real Madrid"
+      },
+      "away": {
+       "code": "OSA",
+       "name": "Osasuna"
+      },
+      "kickoff": "2026-12-13T20:00:00Z",
+      "status": "SCHEDULED",
+      "score": null
+     },
+     {
+      "home": {
+       "code": "ESP",
+       "name": "Espanyol"
+      },
+      "away": {
+       "code": "CEL",
+       "name": "Celta"
+      },
+      "kickoff": "2026-12-14T20:00:00Z",
       "status": "SCHEDULED",
       "score": null
      }
