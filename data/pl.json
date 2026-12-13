@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T18:16:25Z",
+  "updated": "2026-12-13T23:56:30Z",
   "table": [
     {
       "position": 1,
@@ -149,9 +149,9 @@
       "draw": 7,
       "lost": 3,
       "points": 22,
-      "goalsFor": 24,
+      "goalsFor": 27,
       "goalsAgainst": 23,
-      "goalDifference": 1
+      "goalDifference": 4
     },
     {
       "position": 9,
@@ -283,8 +283,8 @@
       "lost": 10,
       "points": 15,
       "goalsFor": 16,
-      "goalsAgainst": 30,
-      "goalDifference": -14
+      "goalsAgainst": 33,
+      "goalDifference": -17
     },
     {
       "position": 16,
@@ -352,15 +352,15 @@
         "tla": "MUN",
         "crest": "https://crests.football-data.org/66.png"
       },
-      "playedGames": 14,
+      "playedGames": 15,
       "form": null,
       "won": 2,
       "draw": 5,
-      "lost": 7,
+      "lost": 8,
       "points": 11,
-      "goalsFor": 18,
-      "goalsAgainst": 30,
-      "goalDifference": -12
+      "goalsFor": 19,
+      "goalsAgainst": 32,
+      "goalDifference": -13
     },
     {
       "position": 20,
@@ -371,15 +371,15 @@
         "tla": "CRY",
         "crest": "https://crests.football-data.org/354.png"
       },
-      "playedGames": 14,
+      "playedGames": 15,
       "form": null,
-      "won": 2,
+      "won": 3,
       "draw": 2,
       "lost": 10,
-      "points": 8,
-      "goalsFor": 18,
-      "goalsAgainst": 35,
-      "goalDifference": -17
+      "points": 11,
+      "goalsFor": 20,
+      "goalsAgainst": 36,
+      "goalDifference": -16
     }
   ],
   "matches": [
@@ -9914,7 +9914,7 @@
       "matchday": 15,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-13T16:02:51Z",
+      "lastUpdated": "2026-12-13T23:25:28Z",
       "homeTeam": {
         "id": 71,
         "name": "Sunderland AFC",
@@ -9980,7 +9980,7 @@
       "matchday": 15,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-13T16:00:43Z",
+      "lastUpdated": "2026-12-13T23:25:28Z",
       "homeTeam": {
         "id": 397,
         "name": "Brighton & Hove Albion FC",
@@ -10046,7 +10046,7 @@
       "matchday": 15,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-13T15:58:35Z",
+      "lastUpdated": "2026-12-13T23:25:28Z",
       "homeTeam": {
         "id": 57,
         "name": "Arsenal FC",
@@ -10108,11 +10108,11 @@
       },
       "id": 560687,
       "utcDate": "2026-12-13T16:30:00Z",
-      "status": "IN_PLAY",
+      "status": "FINISHED",
       "matchday": 15,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-13T18:15:07Z",
+      "lastUpdated": "2026-12-13T23:25:28Z",
       "homeTeam": {
         "id": 1076,
         "name": "Coventry City FC",
@@ -10132,7 +10132,7 @@
         "duration": "REGULAR",
         "fullTime": {
           "home": 0,
-          "away": 3
+          "away": 6
         },
         "halfTime": {
           "home": 0,
@@ -10174,11 +10174,11 @@
       },
       "id": 560683,
       "utcDate": "2026-12-13T19:00:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "matchday": 15,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-13T00:20:34Z",
+      "lastUpdated": "2026-12-13T23:25:28Z",
       "homeTeam": {
         "id": 354,
         "name": "Crystal Palace FC",
@@ -10194,15 +10194,15 @@
         "crest": "https://crests.football-data.org/66.png"
       },
       "score": {
-        "winner": null,
+        "winner": "HOME_TEAM",
         "duration": "REGULAR",
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 2,
+          "away": 1
         },
         "halfTime": {
-          "home": null,
-          "away": null
+          "home": 1,
+          "away": 0
         }
       },
       "odds": {
