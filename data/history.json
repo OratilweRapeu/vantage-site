@@ -854,7 +854,7 @@
       {
         "n": "Arsenal FC",
         "p": 1,
-        "pts": 31
+        "pts": 34
       },
       {
         "n": "Manchester City FC",
@@ -862,19 +862,19 @@
         "pts": 28
       },
       {
-        "n": "Liverpool FC",
+        "n": "Brighton & Hove Albion FC",
         "p": 3,
+        "pts": 27
+      },
+      {
+        "n": "Liverpool FC",
+        "p": 4,
         "pts": 26
       },
       {
         "n": "Brentford FC",
-        "p": 4,
-        "pts": 25
-      },
-      {
-        "n": "Brighton & Hove Albion FC",
         "p": 5,
-        "pts": 24
+        "pts": 25
       },
       {
         "n": "Leeds United FC",
@@ -887,7 +887,7 @@
         "pts": 23
       },
       {
-        "n": "AFC Bournemouth",
+        "n": "Aston Villa FC",
         "p": 8,
         "pts": 22
       },
@@ -897,19 +897,19 @@
         "pts": 22
       },
       {
-        "n": "Hull City AFC",
+        "n": "AFC Bournemouth",
         "p": 10,
+        "pts": 22
+      },
+      {
+        "n": "Hull City AFC",
+        "p": 11,
         "pts": 21
       },
       {
         "n": "Tottenham Hotspur FC",
-        "p": 11,
-        "pts": 20
-      },
-      {
-        "n": "Aston Villa FC",
         "p": 12,
-        "pts": 19
+        "pts": 20
       },
       {
         "n": "Everton FC",
@@ -917,14 +917,14 @@
         "pts": 18
       },
       {
-        "n": "Coventry City FC",
+        "n": "Nottingham Forest FC",
         "p": 14,
         "pts": 15
       },
       {
-        "n": "Nottingham Forest FC",
+        "n": "Coventry City FC",
         "p": 15,
-        "pts": 14
+        "pts": 15
       },
       {
         "n": "Fulham FC",
@@ -934,7 +934,7 @@
       {
         "n": "Sunderland AFC",
         "p": 17,
-        "pts": 12
+        "pts": 13
       },
       {
         "n": "Ipswich Town FC",
