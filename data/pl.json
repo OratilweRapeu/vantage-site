@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T08:48:17Z",
+  "updated": "2026-12-19T11:39:06Z",
   "table": [
     {
       "position": 1,
@@ -10340,7 +10340,14 @@
       "odds": {
         "msg": "Activate Odds-Package in User-Panel to retrieve odds."
       },
-      "referees": []
+      "referees": [
+        {
+          "id": 11620,
+          "name": "Thomas Bramall",
+          "type": "REFEREE",
+          "nationality": "England"
+        }
+      ]
     },
     {
       "area": {
