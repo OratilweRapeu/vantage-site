@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T18:57:09Z",
+  "updated": "2026-12-19T20:04:45Z",
   "table": [
     {
       "position": 1,
@@ -42,6 +42,25 @@
     {
       "position": 3,
       "team": {
+        "id": 64,
+        "name": "Liverpool FC",
+        "shortName": "Liverpool",
+        "tla": "LIV",
+        "crest": "https://crests.football-data.org/64.png"
+      },
+      "playedGames": 16,
+      "form": null,
+      "won": 8,
+      "draw": 5,
+      "lost": 3,
+      "points": 29,
+      "goalsFor": 23,
+      "goalsAgainst": 16,
+      "goalDifference": 7
+    },
+    {
+      "position": 4,
+      "team": {
         "id": 397,
         "name": "Brighton & Hove Albion FC",
         "shortName": "Brighton Hove",
@@ -59,7 +78,7 @@
       "goalDifference": 17
     },
     {
-      "position": 4,
+      "position": 5,
       "team": {
         "id": 341,
         "name": "Leeds United FC",
@@ -76,25 +95,6 @@
       "goalsFor": 22,
       "goalsAgainst": 12,
       "goalDifference": 10
-    },
-    {
-      "position": 5,
-      "team": {
-        "id": 64,
-        "name": "Liverpool FC",
-        "shortName": "Liverpool",
-        "tla": "LIV",
-        "crest": "https://crests.football-data.org/64.png"
-      },
-      "playedGames": 16,
-      "form": null,
-      "won": 7,
-      "draw": 6,
-      "lost": 3,
-      "points": 27,
-      "goalsFor": 22,
-      "goalsAgainst": 16,
-      "goalDifference": 6
     },
     {
       "position": 6,
@@ -222,12 +222,12 @@
       "playedGames": 16,
       "form": null,
       "won": 5,
-      "draw": 6,
-      "lost": 5,
-      "points": 21,
+      "draw": 5,
+      "lost": 6,
+      "points": 20,
       "goalsFor": 17,
-      "goalsAgainst": 16,
-      "goalDifference": 1
+      "goalsAgainst": 17,
+      "goalDifference": 0
     },
     {
       "position": 13,
@@ -10570,11 +10570,11 @@
       },
       "id": 560700,
       "utcDate": "2026-12-19T17:30:00Z",
-      "status": "IN_PLAY",
+      "status": "FINISHED",
       "matchday": 16,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-19T18:55:48Z",
+      "lastUpdated": "2026-12-19T19:29:56Z",
       "homeTeam": {
         "id": 64,
         "name": "Liverpool FC",
@@ -10590,10 +10590,10 @@
         "crest": "https://crests.football-data.org/73.png"
       },
       "score": {
-        "winner": "DRAW",
+        "winner": "HOME_TEAM",
         "duration": "REGULAR",
         "fullTime": {
-          "home": 1,
+          "home": 2,
           "away": 1
         },
         "halfTime": {
