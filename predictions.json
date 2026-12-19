@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T18:57:34+00:00",
+ "updated": "2026-12-19T21:49:45+00:00",
  "order": [
   "PL",
   "PD",
@@ -348,9 +348,9 @@
        "name": "Tottenham"
       },
       "kickoff": "2026-12-19T17:30:00Z",
-      "status": "LIVE",
+      "status": "FT",
       "score": [
-       1,
+       2,
        1
       ]
      },
@@ -732,7 +732,7 @@
        "name": "Villarreal"
       },
       "kickoff": "2026-12-19T17:30:00Z",
-      "status": "LIVE",
+      "status": "FT",
       "score": [
        1,
        3
@@ -748,8 +748,11 @@
        "name": "Real Sociedad"
       },
       "kickoff": "2026-12-19T20:00:00Z",
-      "status": "SCHEDULED",
-      "score": null
+      "status": "LIVE",
+      "score": [
+       3,
+       0
+      ]
      },
      {
       "home": {
