@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T23:18:43Z",
+  "updated": "2026-12-20T00:14:37Z",
   "table": [
     {
       "position": 1,
@@ -10310,7 +10310,7 @@
       "matchday": 16,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-19T14:32:52Z",
+      "lastUpdated": "2026-12-19T23:25:13Z",
       "homeTeam": {
         "id": 402,
         "name": "Brentford FC",
@@ -10376,7 +10376,7 @@
       "matchday": 16,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-19T17:08:36Z",
+      "lastUpdated": "2026-12-19T23:25:13Z",
       "homeTeam": {
         "id": 341,
         "name": "Leeds United FC",
@@ -10442,7 +10442,7 @@
       "matchday": 16,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-19T17:05:56Z",
+      "lastUpdated": "2026-12-19T23:25:13Z",
       "homeTeam": {
         "id": 65,
         "name": "Manchester City FC",
@@ -10508,7 +10508,7 @@
       "matchday": 16,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-19T16:59:00Z",
+      "lastUpdated": "2026-12-19T23:25:13Z",
       "homeTeam": {
         "id": 1044,
         "name": "AFC Bournemouth",
@@ -10574,7 +10574,7 @@
       "matchday": 16,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-19T19:29:56Z",
+      "lastUpdated": "2026-12-19T23:25:13Z",
       "homeTeam": {
         "id": 64,
         "name": "Liverpool FC",
