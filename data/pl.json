@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T15:06:28Z",
+  "updated": "2026-12-20T15:56:27Z",
   "table": [
     {
       "position": 1,
@@ -54,9 +54,9 @@
       "draw": 3,
       "lost": 4,
       "points": 30,
-      "goalsFor": 29,
+      "goalsFor": 32,
       "goalsAgainst": 11,
-      "goalDifference": 18
+      "goalDifference": 21
     },
     {
       "position": 4,
@@ -244,8 +244,8 @@
       "draw": 6,
       "lost": 6,
       "points": 18,
-      "goalsFor": 16,
-      "goalsAgainst": 20,
+      "goalsFor": 17,
+      "goalsAgainst": 21,
       "goalDifference": -4
     },
     {
@@ -263,8 +263,8 @@
       "draw": 6,
       "lost": 6,
       "points": 18,
-      "goalsFor": 17,
-      "goalsAgainst": 22,
+      "goalsFor": 18,
+      "goalsAgainst": 23,
       "goalDifference": -5
     },
     {
@@ -302,8 +302,8 @@
       "lost": 10,
       "points": 14,
       "goalsFor": 22,
-      "goalsAgainst": 36,
-      "goalDifference": -14
+      "goalsAgainst": 37,
+      "goalDifference": -15
     },
     {
       "position": 17,
@@ -339,9 +339,9 @@
       "draw": 4,
       "lost": 9,
       "points": 13,
-      "goalsFor": 12,
+      "goalsFor": 13,
       "goalsAgainst": 25,
-      "goalDifference": -13
+      "goalDifference": -12
     },
     {
       "position": 19,
@@ -359,8 +359,8 @@
       "lost": 10,
       "points": 12,
       "goalsFor": 18,
-      "goalsAgainst": 32,
-      "goalDifference": -14
+      "goalsAgainst": 35,
+      "goalDifference": -17
     },
     {
       "position": 20,
@@ -10640,7 +10640,7 @@
       "matchday": 16,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-20T14:54:44Z",
+      "lastUpdated": "2026-12-20T15:53:24Z",
       "homeTeam": {
         "id": 397,
         "name": "Brighton & Hove Albion FC",
@@ -10659,7 +10659,7 @@
         "winner": "HOME_TEAM",
         "duration": "REGULAR",
         "fullTime": {
-          "home": 1,
+          "home": 4,
           "away": 0
         },
         "halfTime": {
@@ -10706,7 +10706,7 @@
       "matchday": 16,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-20T14:57:56Z",
+      "lastUpdated": "2026-12-20T15:54:28Z",
       "homeTeam": {
         "id": 351,
         "name": "Nottingham Forest FC",
@@ -10725,8 +10725,8 @@
         "winner": "HOME_TEAM",
         "duration": "REGULAR",
         "fullTime": {
-          "home": 1,
-          "away": 0
+          "home": 2,
+          "away": 1
         },
         "halfTime": {
           "home": 1,
@@ -10772,7 +10772,7 @@
       "matchday": 16,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-20T14:55:48Z",
+      "lastUpdated": "2026-12-20T15:54:28Z",
       "homeTeam": {
         "id": 71,
         "name": "Sunderland AFC",
@@ -10791,7 +10791,7 @@
         "winner": "AWAY_TEAM",
         "duration": "REGULAR",
         "fullTime": {
-          "home": 0,
+          "home": 1,
           "away": 2
         },
         "halfTime": {

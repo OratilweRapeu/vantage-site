@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T10:58:53+00:00",
+ "updated": "2026-12-20T15:56:51+00:00",
  "order": [
   "PL",
   "PD",
@@ -364,8 +364,11 @@
        "name": "Ipswich Town"
       },
       "kickoff": "2026-12-20T14:00:00Z",
-      "status": "SCHEDULED",
-      "score": null
+      "status": "LIVE",
+      "score": [
+       4,
+       0
+      ]
      },
      {
       "home": {
@@ -377,8 +380,11 @@
        "name": "Everton"
       },
       "kickoff": "2026-12-20T14:00:00Z",
-      "status": "SCHEDULED",
-      "score": null
+      "status": "LIVE",
+      "score": [
+       2,
+       1
+      ]
      },
      {
       "home": {
@@ -390,8 +396,11 @@
        "name": "Crystal Palace"
       },
       "kickoff": "2026-12-20T14:00:00Z",
-      "status": "SCHEDULED",
-      "score": null
+      "status": "LIVE",
+      "score": [
+       1,
+       2
+      ]
      },
      {
       "home": {
@@ -764,8 +773,11 @@
        "name": "Málaga"
       },
       "kickoff": "2026-12-20T13:00:00Z",
-      "status": "SCHEDULED",
-      "score": null
+      "status": "FT",
+      "score": [
+       3,
+       2
+      ]
      },
      {
       "home": {
@@ -777,8 +789,11 @@
        "name": "Atleti"
       },
       "kickoff": "2026-12-20T15:15:00Z",
-      "status": "SCHEDULED",
-      "score": null
+      "status": "LIVE",
+      "score": [
+       0,
+       0
+      ]
      },
      {
       "home": {
