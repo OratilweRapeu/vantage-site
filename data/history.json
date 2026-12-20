@@ -968,14 +968,14 @@
         "pts": 31
       },
       {
-        "n": "Liverpool FC",
+        "n": "Brighton & Hove Albion FC",
         "p": 3,
-        "pts": 29
+        "pts": 30
       },
       {
-        "n": "Brighton & Hove Albion FC",
+        "n": "Liverpool FC",
         "p": 4,
-        "pts": 27
+        "pts": 29
       },
       {
         "n": "Leeds United FC",
@@ -1018,42 +1018,42 @@
         "pts": 20
       },
       {
-        "n": "Everton FC",
+        "n": "Nottingham Forest FC",
         "p": 13,
         "pts": 18
       },
       {
-        "n": "Coventry City FC",
+        "n": "Everton FC",
         "p": 14,
+        "pts": 18
+      },
+      {
+        "n": "Coventry City FC",
+        "p": 15,
         "pts": 16
       },
       {
-        "n": "Nottingham Forest FC",
-        "p": 15,
-        "pts": 15
+        "n": "Crystal Palace FC",
+        "p": 16,
+        "pts": 14
       },
       {
         "n": "Fulham FC",
-        "p": 16,
-        "pts": 13
-      },
-      {
-        "n": "Sunderland AFC",
         "p": 17,
         "pts": 13
       },
       {
-        "n": "Ipswich Town FC",
+        "n": "Sunderland AFC",
         "p": 18,
+        "pts": 13
+      },
+      {
+        "n": "Ipswich Town FC",
+        "p": 19,
         "pts": 12
       },
       {
         "n": "Manchester United FC",
-        "p": 19,
-        "pts": 11
-      },
-      {
-        "n": "Crystal Palace FC",
         "p": 20,
         "pts": 11
       }
