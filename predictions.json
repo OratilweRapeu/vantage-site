@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T15:56:51+00:00",
+ "updated": "2026-12-20T19:42:58+00:00",
  "order": [
   "PL",
   "PD",
@@ -364,7 +364,7 @@
        "name": "Ipswich Town"
       },
       "kickoff": "2026-12-20T14:00:00Z",
-      "status": "LIVE",
+      "status": "FT",
       "score": [
        4,
        0
@@ -380,7 +380,7 @@
        "name": "Everton"
       },
       "kickoff": "2026-12-20T14:00:00Z",
-      "status": "LIVE",
+      "status": "FT",
       "score": [
        2,
        1
@@ -396,9 +396,9 @@
        "name": "Crystal Palace"
       },
       "kickoff": "2026-12-20T14:00:00Z",
-      "status": "LIVE",
+      "status": "FT",
       "score": [
-       1,
+       2,
        2
       ]
      },
@@ -412,8 +412,11 @@
        "name": "Man United"
       },
       "kickoff": "2026-12-20T16:30:00Z",
-      "status": "SCHEDULED",
-      "score": null
+      "status": "FT",
+      "score": [
+       3,
+       2
+      ]
      },
      {
       "home": {
@@ -789,10 +792,10 @@
        "name": "Atleti"
       },
       "kickoff": "2026-12-20T15:15:00Z",
-      "status": "LIVE",
+      "status": "FT",
       "score": [
        0,
-       0
+       2
       ]
      },
      {
@@ -805,8 +808,11 @@
        "name": "Levante"
       },
       "kickoff": "2026-12-20T17:30:00Z",
-      "status": "SCHEDULED",
-      "score": null
+      "status": "FT",
+      "score": [
+       1,
+       0
+      ]
      },
      {
       "home": {
@@ -818,8 +824,11 @@
        "name": "Elche"
       },
       "kickoff": "2026-12-20T17:30:00Z",
-      "status": "SCHEDULED",
-      "score": null
+      "status": "FT",
+      "score": [
+       2,
+       0
+      ]
      },
      {
       "home": {
