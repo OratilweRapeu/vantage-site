@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T19:42:58+00:00",
+ "updated": "2026-12-20T22:56:23+00:00",
  "order": [
   "PL",
   "PD",
@@ -840,8 +840,11 @@
        "name": "Real Madrid"
       },
       "kickoff": "2026-12-20T20:00:00Z",
-      "status": "SCHEDULED",
-      "score": null
+      "status": "FT",
+      "score": [
+       0,
+       3
+      ]
      },
      {
       "home": {
