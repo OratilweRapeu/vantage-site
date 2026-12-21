@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T18:00:30Z",
+  "updated": "2026-12-21T18:42:38Z",
   "table": [
     {
       "position": 1,
@@ -10934,7 +10934,14 @@
       "odds": {
         "msg": "Activate Odds-Package in User-Panel to retrieve odds."
       },
-      "referees": []
+      "referees": [
+        {
+          "id": 11327,
+          "name": "John Brooks",
+          "type": "REFEREE",
+          "nationality": "England"
+        }
+      ]
     },
     {
       "area": {
