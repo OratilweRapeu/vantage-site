@@ -1069,14 +1069,14 @@
         "pts": 37
       },
       {
-        "n": "Manchester City FC",
+        "n": "Brighton & Hove Albion FC",
         "p": 2,
         "pts": 31
       },
       {
-        "n": "Brighton & Hove Albion FC",
+        "n": "Manchester City FC",
         "p": 3,
-        "pts": 30
+        "pts": 31
       },
       {
         "n": "Liverpool FC",
@@ -1084,19 +1084,19 @@
         "pts": 29
       },
       {
-        "n": "Leeds United FC",
+        "n": "Aston Villa FC",
         "p": 5,
+        "pts": 28
+      },
+      {
+        "n": "Leeds United FC",
+        "p": 6,
         "pts": 27
       },
       {
         "n": "Brentford FC",
-        "p": 6,
-        "pts": 25
-      },
-      {
-        "n": "Aston Villa FC",
         "p": 7,
-        "pts": 25
+        "pts": 26
       },
       {
         "n": "Newcastle United FC",
@@ -1109,27 +1109,27 @@
         "pts": 24
       },
       {
-        "n": "Chelsea FC",
+        "n": "AFC Bournemouth",
         "p": 10,
-        "pts": 23
+        "pts": 24
       },
       {
-        "n": "AFC Bournemouth",
+        "n": "Chelsea FC",
         "p": 11,
         "pts": 23
       },
       {
         "n": "Tottenham Hotspur FC",
         "p": 12,
-        "pts": 20
-      },
-      {
-        "n": "Nottingham Forest FC",
-        "p": 13,
-        "pts": 18
+        "pts": 21
       },
       {
         "n": "Everton FC",
+        "p": 13,
+        "pts": 19
+      },
+      {
+        "n": "Nottingham Forest FC",
         "p": 14,
         "pts": 18
       },
@@ -1141,20 +1141,20 @@
       {
         "n": "Sunderland AFC",
         "p": 16,
-        "pts": 14
+        "pts": 15
       },
       {
         "n": "Fulham FC",
         "p": 17,
+        "pts": 14
+      },
+      {
+        "n": "Ipswich Town FC",
+        "p": 18,
         "pts": 13
       },
       {
         "n": "Crystal Palace FC",
-        "p": 18,
-        "pts": 12
-      },
-      {
-        "n": "Ipswich Town FC",
         "p": 19,
         "pts": 12
       },
