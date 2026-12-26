@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T16:42:26Z",
+  "updated": "2026-12-26T19:35:31Z",
   "table": [
     {
       "position": 1,
@@ -35,9 +35,9 @@
       "draw": 3,
       "lost": 4,
       "points": 33,
-      "goalsFor": 35,
+      "goalsFor": 36,
       "goalsAgainst": 11,
-      "goalDifference": 24
+      "goalDifference": 25
     },
     {
       "position": 3,
@@ -67,14 +67,14 @@
         "tla": "LIV",
         "crest": "https://crests.football-data.org/64.png"
       },
-      "playedGames": 16,
+      "playedGames": 17,
       "form": null,
       "won": 8,
-      "draw": 5,
+      "draw": 6,
       "lost": 3,
-      "points": 29,
-      "goalsFor": 23,
-      "goalsAgainst": 16,
+      "points": 30,
+      "goalsFor": 24,
+      "goalsAgainst": 17,
       "goalDifference": 7
     },
     {
@@ -137,6 +137,25 @@
     {
       "position": 8,
       "team": {
+        "id": 322,
+        "name": "Hull City AFC",
+        "shortName": "Hull City",
+        "tla": "HUL",
+        "crest": "https://crests.football-data.org/322.png"
+      },
+      "playedGames": 17,
+      "form": null,
+      "won": 6,
+      "draw": 7,
+      "lost": 4,
+      "points": 25,
+      "goalsFor": 23,
+      "goalsAgainst": 17,
+      "goalDifference": 6
+    },
+    {
+      "position": 9,
+      "team": {
         "id": 67,
         "name": "Newcastle United FC",
         "shortName": "Newcastle",
@@ -152,25 +171,6 @@
       "goalsFor": 25,
       "goalsAgainst": 21,
       "goalDifference": 4
-    },
-    {
-      "position": 9,
-      "team": {
-        "id": 322,
-        "name": "Hull City AFC",
-        "shortName": "Hull City",
-        "tla": "HUL",
-        "crest": "https://crests.football-data.org/322.png"
-      },
-      "playedGames": 16,
-      "form": null,
-      "won": 6,
-      "draw": 6,
-      "lost": 4,
-      "points": 24,
-      "goalsFor": 22,
-      "goalsAgainst": 16,
-      "goalDifference": 6
     },
     {
       "position": 10,
@@ -321,8 +321,8 @@
       "lost": 8,
       "points": 13,
       "goalsFor": 15,
-      "goalsAgainst": 26,
-      "goalDifference": -11
+      "goalsAgainst": 27,
+      "goalDifference": -12
     },
     {
       "position": 18,
@@ -11032,11 +11032,11 @@
       },
       "id": 560705,
       "utcDate": "2026-12-26T15:00:00Z",
-      "status": "IN_PLAY",
+      "status": "FINISHED",
       "matchday": 17,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-26T16:41:56Z",
+      "lastUpdated": "2026-12-26T16:59:00Z",
       "homeTeam": {
         "id": 62,
         "name": "Everton FC",
@@ -11098,11 +11098,11 @@
       },
       "id": 560708,
       "utcDate": "2026-12-26T15:00:00Z",
-      "status": "IN_PLAY",
+      "status": "FINISHED",
       "matchday": 17,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-26T16:41:56Z",
+      "lastUpdated": "2026-12-26T17:00:04Z",
       "homeTeam": {
         "id": 63,
         "name": "Fulham FC",
@@ -11122,7 +11122,7 @@
         "duration": "REGULAR",
         "fullTime": {
           "home": 0,
-          "away": 3
+          "away": 4
         },
         "halfTime": {
           "home": 0,
@@ -11164,11 +11164,11 @@
       },
       "id": 560709,
       "utcDate": "2026-12-26T15:00:00Z",
-      "status": "IN_PLAY",
+      "status": "FINISHED",
       "matchday": 17,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-26T16:41:56Z",
+      "lastUpdated": "2026-12-26T17:00:04Z",
       "homeTeam": {
         "id": 73,
         "name": "Tottenham Hotspur FC",
@@ -11230,11 +11230,11 @@
       },
       "id": 560711,
       "utcDate": "2026-12-26T15:00:00Z",
-      "status": "IN_PLAY",
+      "status": "FINISHED",
       "matchday": 17,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-26T16:41:56Z",
+      "lastUpdated": "2026-12-26T17:02:12Z",
       "homeTeam": {
         "id": 349,
         "name": "Ipswich Town FC",
@@ -11296,11 +11296,11 @@
       },
       "id": 560710,
       "utcDate": "2026-12-26T17:30:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "matchday": 17,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-26T00:20:28Z",
+      "lastUpdated": "2026-12-26T19:30:28Z",
       "homeTeam": {
         "id": 322,
         "name": "Hull City AFC",
@@ -11316,15 +11316,15 @@
         "crest": "https://crests.football-data.org/64.png"
       },
       "score": {
-        "winner": null,
+        "winner": "DRAW",
         "duration": "REGULAR",
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 1,
+          "away": 1
         },
         "halfTime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 1
         }
       },
       "odds": {
@@ -11396,7 +11396,14 @@
       "odds": {
         "msg": "Activate Odds-Package in User-Panel to retrieve odds."
       },
-      "referees": []
+      "referees": [
+        {
+          "id": 11494,
+          "name": "Stuart Attwell",
+          "type": "REFEREE",
+          "nationality": "England"
+        }
+      ]
     },
     {
       "area": {
