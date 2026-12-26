@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T16:42:50+00:00",
+ "updated": "2026-12-26T20:33:05+00:00",
  "order": [
   "PL",
   "PD",
@@ -300,7 +300,7 @@
        "name": "Sunderland"
       },
       "kickoff": "2026-12-26T15:00:00Z",
-      "status": "LIVE",
+      "status": "FT",
       "score": [
        0,
        2
@@ -316,10 +316,10 @@
        "name": "Brighton Hove"
       },
       "kickoff": "2026-12-26T15:00:00Z",
-      "status": "LIVE",
+      "status": "FT",
       "score": [
        0,
-       3
+       4
       ]
      },
      {
@@ -332,7 +332,7 @@
        "name": "Bournemouth"
       },
       "kickoff": "2026-12-26T15:00:00Z",
-      "status": "LIVE",
+      "status": "FT",
       "score": [
        1,
        0
@@ -348,7 +348,7 @@
        "name": "Brentford"
       },
       "kickoff": "2026-12-26T15:00:00Z",
-      "status": "LIVE",
+      "status": "FT",
       "score": [
        0,
        0
@@ -364,8 +364,11 @@
        "name": "Liverpool"
       },
       "kickoff": "2026-12-26T17:30:00Z",
-      "status": "SCHEDULED",
-      "score": null
+      "status": "FT",
+      "score": [
+       1,
+       1
+      ]
      },
      {
       "home": {
@@ -377,8 +380,11 @@
        "name": "Man City"
       },
       "kickoff": "2026-12-26T20:00:00Z",
-      "status": "SCHEDULED",
-      "score": null
+      "status": "LIVE",
+      "score": [
+       0,
+       1
+      ]
      },
      {
       "home": {
