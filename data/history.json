@@ -1099,19 +1099,19 @@
         "pts": 26
       },
       {
-        "n": "Hull City AFC",
+        "n": "Chelsea FC",
         "p": 8,
-        "pts": 25
+        "pts": 26
       },
       {
-        "n": "Newcastle United FC",
+        "n": "Hull City AFC",
         "p": 9,
         "pts": 25
       },
       {
-        "n": "Chelsea FC",
+        "n": "Newcastle United FC",
         "p": 10,
-        "pts": 23
+        "pts": 25
       },
       {
         "n": "Tottenham Hotspur FC",
@@ -1126,7 +1126,7 @@
       {
         "n": "Nottingham Forest FC",
         "p": 13,
-        "pts": 18
+        "pts": 19
       },
       {
         "n": "Everton FC",
@@ -1154,14 +1154,14 @@
         "pts": 13
       },
       {
-        "n": "Crystal Palace FC",
+        "n": "Manchester United FC",
         "p": 19,
         "pts": 12
       },
       {
-        "n": "Manchester United FC",
+        "n": "Crystal Palace FC",
         "p": 20,
-        "pts": 11
+        "pts": 12
       }
     ]
   }
