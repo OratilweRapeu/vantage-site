@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T18:37:58Z",
+  "updated": "2026-12-27T21:17:15Z",
   "table": [
     {
       "position": 1,
@@ -10,14 +10,14 @@
         "tla": "ARS",
         "crest": "https://crests.football-data.org/57.png"
       },
-      "playedGames": 16,
+      "playedGames": 17,
       "form": null,
       "won": 11,
-      "draw": 4,
+      "draw": 5,
       "lost": 1,
-      "points": 37,
-      "goalsFor": 28,
-      "goalsAgainst": 14,
+      "points": 38,
+      "goalsFor": 29,
+      "goalsAgainst": 15,
       "goalDifference": 14
     },
     {
@@ -346,6 +346,25 @@
     {
       "position": 19,
       "team": {
+        "id": 354,
+        "name": "Crystal Palace FC",
+        "shortName": "Crystal Palace",
+        "tla": "CRY",
+        "crest": "https://crests.football-data.org/354.png"
+      },
+      "playedGames": 17,
+      "form": null,
+      "won": 3,
+      "draw": 4,
+      "lost": 10,
+      "points": 13,
+      "goalsFor": 23,
+      "goalsAgainst": 39,
+      "goalDifference": -16
+    },
+    {
+      "position": 20,
+      "team": {
         "id": 349,
         "name": "Ipswich Town FC",
         "shortName": "Ipswich Town",
@@ -361,25 +380,6 @@
       "goalsFor": 18,
       "goalsAgainst": 35,
       "goalDifference": -17
-    },
-    {
-      "position": 20,
-      "team": {
-        "id": 354,
-        "name": "Crystal Palace FC",
-        "shortName": "Crystal Palace",
-        "tla": "CRY",
-        "crest": "https://crests.football-data.org/354.png"
-      },
-      "playedGames": 16,
-      "form": null,
-      "won": 3,
-      "draw": 3,
-      "lost": 10,
-      "points": 12,
-      "goalsFor": 22,
-      "goalsAgainst": 38,
-      "goalDifference": -16
     }
   ],
   "matches": [
@@ -11428,11 +11428,11 @@
       },
       "id": 560706,
       "utcDate": "2026-12-27T14:00:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "matchday": 17,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-27T01:32:00Z",
+      "lastUpdated": "2026-12-27T16:00:52Z",
       "homeTeam": {
         "id": 1076,
         "name": "Coventry City FC",
@@ -11448,15 +11448,15 @@
         "crest": "https://crests.football-data.org/61.png"
       },
       "score": {
-        "winner": null,
+        "winner": "AWAY_TEAM",
         "duration": "REGULAR",
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 1,
+          "away": 3
         },
         "halfTime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 1
         }
       },
       "odds": {
@@ -11494,11 +11494,11 @@
       },
       "id": 560703,
       "utcDate": "2026-12-27T16:30:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "matchday": 17,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-27T00:20:30Z",
+      "lastUpdated": "2026-12-27T18:28:36Z",
       "homeTeam": {
         "id": 66,
         "name": "Manchester United FC",
@@ -11514,15 +11514,15 @@
         "crest": "https://crests.football-data.org/351.png"
       },
       "score": {
-        "winner": null,
+        "winner": "HOME_TEAM",
         "duration": "REGULAR",
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 2,
+          "away": 0
         },
         "halfTime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 0
         }
       },
       "odds": {
@@ -11560,11 +11560,11 @@
       },
       "id": 560704,
       "utcDate": "2026-12-27T19:00:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "matchday": 17,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-27T01:32:00Z",
+      "lastUpdated": "2026-12-27T20:57:56Z",
       "homeTeam": {
         "id": 354,
         "name": "Crystal Palace FC",
@@ -11580,15 +11580,15 @@
         "crest": "https://crests.football-data.org/57.png"
       },
       "score": {
-        "winner": null,
+        "winner": "DRAW",
         "duration": "REGULAR",
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 1,
+          "away": 1
         },
         "halfTime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 0
         }
       },
       "odds": {
