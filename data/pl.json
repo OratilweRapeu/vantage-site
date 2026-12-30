@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T18:58:10Z",
+  "updated": "2026-12-30T00:04:07Z",
   "table": [
     {
       "position": 1,
@@ -29,12 +29,12 @@
         "tla": "MCI",
         "crest": "https://crests.football-data.org/65.png"
       },
-      "playedGames": 17,
+      "playedGames": 18,
       "form": null,
       "won": 10,
-      "draw": 4,
+      "draw": 5,
       "lost": 3,
-      "points": 34,
+      "points": 35,
       "goalsFor": 34,
       "goalsAgainst": 22,
       "goalDifference": 12
@@ -48,18 +48,37 @@
         "tla": "BHA",
         "crest": "https://crests.football-data.org/397.png"
       },
-      "playedGames": 17,
+      "playedGames": 18,
       "form": null,
       "won": 10,
-      "draw": 3,
+      "draw": 4,
       "lost": 4,
-      "points": 33,
-      "goalsFor": 36,
-      "goalsAgainst": 11,
+      "points": 34,
+      "goalsFor": 37,
+      "goalsAgainst": 12,
       "goalDifference": 25
     },
     {
       "position": 4,
+      "team": {
+        "id": 341,
+        "name": "Leeds United FC",
+        "shortName": "Leeds United",
+        "tla": "LEE",
+        "crest": "https://crests.football-data.org/341.png"
+      },
+      "playedGames": 18,
+      "form": null,
+      "won": 8,
+      "draw": 6,
+      "lost": 4,
+      "points": 30,
+      "goalsFor": 27,
+      "goalsAgainst": 14,
+      "goalDifference": 13
+    },
+    {
+      "position": 5,
       "team": {
         "id": 64,
         "name": "Liverpool FC",
@@ -78,7 +97,7 @@
       "goalDifference": 7
     },
     {
-      "position": 5,
+      "position": 6,
       "team": {
         "id": 58,
         "name": "Aston Villa FC",
@@ -94,25 +113,6 @@
       "points": 28,
       "goalsFor": 31,
       "goalsAgainst": 23,
-      "goalDifference": 8
-    },
-    {
-      "position": 6,
-      "team": {
-        "id": 341,
-        "name": "Leeds United FC",
-        "shortName": "Leeds United",
-        "tla": "LEE",
-        "crest": "https://crests.football-data.org/341.png"
-      },
-      "playedGames": 17,
-      "form": null,
-      "won": 7,
-      "draw": 6,
-      "lost": 4,
-      "points": 27,
-      "goalsFor": 22,
-      "goalsAgainst": 14,
       "goalDifference": 8
     },
     {
@@ -156,25 +156,6 @@
     {
       "position": 9,
       "team": {
-        "id": 322,
-        "name": "Hull City AFC",
-        "shortName": "Hull City",
-        "tla": "HUL",
-        "crest": "https://crests.football-data.org/322.png"
-      },
-      "playedGames": 17,
-      "form": null,
-      "won": 6,
-      "draw": 7,
-      "lost": 4,
-      "points": 25,
-      "goalsFor": 23,
-      "goalsAgainst": 17,
-      "goalDifference": 6
-    },
-    {
-      "position": 10,
-      "team": {
         "id": 67,
         "name": "Newcastle United FC",
         "shortName": "Newcastle",
@@ -192,6 +173,25 @@
       "goalDifference": 3
     },
     {
+      "position": 10,
+      "team": {
+        "id": 322,
+        "name": "Hull City AFC",
+        "shortName": "Hull City",
+        "tla": "HUL",
+        "crest": "https://crests.football-data.org/322.png"
+      },
+      "playedGames": 18,
+      "form": null,
+      "won": 6,
+      "draw": 7,
+      "lost": 5,
+      "points": 25,
+      "goalsFor": 23,
+      "goalsAgainst": 22,
+      "goalDifference": 1
+    },
+    {
       "position": 11,
       "team": {
         "id": 73,
@@ -200,14 +200,14 @@
         "tla": "TOT",
         "crest": "https://crests.football-data.org/73.png"
       },
-      "playedGames": 17,
+      "playedGames": 18,
       "form": null,
       "won": 6,
-      "draw": 5,
+      "draw": 6,
       "lost": 6,
-      "points": 23,
-      "goalsFor": 18,
-      "goalsAgainst": 17,
+      "points": 24,
+      "goalsFor": 19,
+      "goalsAgainst": 18,
       "goalDifference": 1
     },
     {
@@ -232,6 +232,25 @@
     {
       "position": 13,
       "team": {
+        "id": 62,
+        "name": "Everton FC",
+        "shortName": "Everton",
+        "tla": "EVE",
+        "crest": "https://crests.football-data.org/62.png"
+      },
+      "playedGames": 18,
+      "form": null,
+      "won": 4,
+      "draw": 7,
+      "lost": 7,
+      "points": 19,
+      "goalsFor": 18,
+      "goalsAgainst": 25,
+      "goalDifference": -7
+    },
+    {
+      "position": 14,
+      "team": {
         "id": 351,
         "name": "Nottingham Forest FC",
         "shortName": "Nottingham",
@@ -247,25 +266,6 @@
       "goalsFor": 17,
       "goalsAgainst": 23,
       "goalDifference": -6
-    },
-    {
-      "position": 14,
-      "team": {
-        "id": 62,
-        "name": "Everton FC",
-        "shortName": "Everton",
-        "tla": "EVE",
-        "crest": "https://crests.football-data.org/62.png"
-      },
-      "playedGames": 17,
-      "form": null,
-      "won": 4,
-      "draw": 6,
-      "lost": 7,
-      "points": 18,
-      "goalsFor": 18,
-      "goalsAgainst": 25,
-      "goalDifference": -7
     },
     {
       "position": 15,
@@ -8462,7 +8462,7 @@
       "matchday": 13,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-29T00:20:29Z",
+      "lastUpdated": "2026-12-29T23:25:11Z",
       "homeTeam": {
         "id": 322,
         "name": "Hull City AFC",
@@ -11626,11 +11626,11 @@
       },
       "id": 560716,
       "utcDate": "2026-12-29T19:30:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "matchday": 18,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-29T00:20:29Z",
+      "lastUpdated": "2026-12-29T23:25:11Z",
       "homeTeam": {
         "id": 322,
         "name": "Hull City AFC",
@@ -11646,15 +11646,15 @@
         "crest": "https://crests.football-data.org/341.png"
       },
       "score": {
-        "winner": null,
+        "winner": "AWAY_TEAM",
         "duration": "REGULAR",
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 5
         },
         "halfTime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 3
         }
       },
       "odds": {
@@ -11692,11 +11692,11 @@
       },
       "id": 560719,
       "utcDate": "2026-12-29T19:30:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "matchday": 18,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-29T00:20:29Z",
+      "lastUpdated": "2026-12-29T23:25:11Z",
       "homeTeam": {
         "id": 73,
         "name": "Tottenham Hotspur FC",
@@ -11712,15 +11712,15 @@
         "crest": "https://crests.football-data.org/397.png"
       },
       "score": {
-        "winner": null,
+        "winner": "DRAW",
         "duration": "REGULAR",
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 1,
+          "away": 1
         },
         "halfTime": {
-          "home": null,
-          "away": null
+          "home": 1,
+          "away": 1
         }
       },
       "odds": {
@@ -11758,11 +11758,11 @@
       },
       "id": 560720,
       "utcDate": "2026-12-29T20:15:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "matchday": 18,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-29T00:20:29Z",
+      "lastUpdated": "2026-12-29T23:25:11Z",
       "homeTeam": {
         "id": 62,
         "name": "Everton FC",
@@ -11778,15 +11778,15 @@
         "crest": "https://crests.football-data.org/65.png"
       },
       "score": {
-        "winner": null,
+        "winner": "DRAW",
         "duration": "REGULAR",
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 0
         },
         "halfTime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 0
         }
       },
       "odds": {

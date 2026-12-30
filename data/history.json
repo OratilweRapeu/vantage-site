@@ -1167,7 +1167,7 @@
   },
   {
     "md": 18,
-    "date": "2026-12-29",
+    "date": "2026-12-30",
     "t": [
       {
         "n": "Arsenal FC",
@@ -1177,27 +1177,27 @@
       {
         "n": "Manchester City FC",
         "p": 2,
-        "pts": 34
+        "pts": 35
       },
       {
         "n": "Brighton & Hove Albion FC",
         "p": 3,
-        "pts": 33
+        "pts": 34
       },
       {
-        "n": "Liverpool FC",
+        "n": "Leeds United FC",
         "p": 4,
         "pts": 30
       },
       {
-        "n": "Aston Villa FC",
+        "n": "Liverpool FC",
         "p": 5,
-        "pts": 28
+        "pts": 30
       },
       {
-        "n": "Leeds United FC",
+        "n": "Aston Villa FC",
         "p": 6,
-        "pts": 27
+        "pts": 28
       },
       {
         "n": "Brentford FC",
@@ -1210,19 +1210,19 @@
         "pts": 26
       },
       {
-        "n": "Hull City AFC",
+        "n": "Newcastle United FC",
         "p": 9,
         "pts": 25
       },
       {
-        "n": "Newcastle United FC",
+        "n": "Hull City AFC",
         "p": 10,
         "pts": 25
       },
       {
         "n": "Tottenham Hotspur FC",
         "p": 11,
-        "pts": 23
+        "pts": 24
       },
       {
         "n": "AFC Bournemouth",
@@ -1230,12 +1230,12 @@
         "pts": 23
       },
       {
-        "n": "Nottingham Forest FC",
+        "n": "Everton FC",
         "p": 13,
-        "pts": 18
+        "pts": 19
       },
       {
-        "n": "Everton FC",
+        "n": "Nottingham Forest FC",
         "p": 14,
         "pts": 18
       },
