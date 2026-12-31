@@ -1167,7 +1167,7 @@
   },
   {
     "md": 18,
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "t": [
       {
         "n": "Arsenal FC",
@@ -1185,9 +1185,9 @@
         "pts": 34
       },
       {
-        "n": "Aston Villa FC",
+        "n": "Liverpool FC",
         "p": 4,
-        "pts": 31
+        "pts": 33
       },
       {
         "n": "Leeds United FC",
@@ -1195,19 +1195,19 @@
         "pts": 30
       },
       {
-        "n": "Liverpool FC",
-        "p": 6,
-        "pts": 30
-      },
-      {
         "n": "Brentford FC",
-        "p": 7,
+        "p": 6,
         "pts": 29
       },
       {
         "n": "Chelsea FC",
-        "p": 8,
+        "p": 7,
         "pts": 29
+      },
+      {
+        "n": "Aston Villa FC",
+        "p": 8,
+        "pts": 28
       },
       {
         "n": "Newcastle United FC",
