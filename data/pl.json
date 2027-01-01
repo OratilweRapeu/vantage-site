@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T18:38:35Z",
+  "updated": "2027-01-01T20:16:59Z",
   "table": [
     {
       "position": 1,
@@ -86,12 +86,12 @@
         "tla": "LEE",
         "crest": "https://crests.football-data.org/341.png"
       },
-      "playedGames": 18,
+      "playedGames": 19,
       "form": null,
       "won": 8,
-      "draw": 6,
+      "draw": 7,
       "lost": 4,
-      "points": 30,
+      "points": 31,
       "goalsFor": 27,
       "goalsAgainst": 14,
       "goalDifference": 13
@@ -232,6 +232,25 @@
     {
       "position": 13,
       "team": {
+        "id": 62,
+        "name": "Everton FC",
+        "shortName": "Everton",
+        "tla": "EVE",
+        "crest": "https://crests.football-data.org/62.png"
+      },
+      "playedGames": 19,
+      "form": null,
+      "won": 4,
+      "draw": 8,
+      "lost": 7,
+      "points": 20,
+      "goalsFor": 18,
+      "goalsAgainst": 25,
+      "goalDifference": -7
+    },
+    {
+      "position": 14,
+      "team": {
         "id": 351,
         "name": "Nottingham Forest FC",
         "shortName": "Nottingham",
@@ -247,25 +266,6 @@
       "goalsFor": 19,
       "goalsAgainst": 25,
       "goalDifference": -6
-    },
-    {
-      "position": 14,
-      "team": {
-        "id": 62,
-        "name": "Everton FC",
-        "shortName": "Everton",
-        "tla": "EVE",
-        "crest": "https://crests.football-data.org/62.png"
-      },
-      "playedGames": 18,
-      "form": null,
-      "won": 4,
-      "draw": 7,
-      "lost": 7,
-      "points": 19,
-      "goalsFor": 18,
-      "goalsAgainst": 25,
-      "goalDifference": -7
     },
     {
       "position": 15,
