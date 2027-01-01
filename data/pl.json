@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T12:22:35Z",
+  "updated": "2027-01-01T18:38:35Z",
   "table": [
     {
       "position": 1,
@@ -12320,7 +12320,14 @@
       "odds": {
         "msg": "Activate Odds-Package in User-Panel to retrieve odds."
       },
-      "referees": []
+      "referees": [
+        {
+          "id": 210717,
+          "name": "Farai Hallam",
+          "type": "REFEREE",
+          "nationality": "England"
+        }
+      ]
     },
     {
       "area": {
