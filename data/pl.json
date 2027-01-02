@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-02T14:09:51Z",
+  "updated": "2027-01-02T15:40:03Z",
   "table": [
     {
       "position": 1,
@@ -10,12 +10,12 @@
         "tla": "ARS",
         "crest": "https://crests.football-data.org/57.png"
       },
-      "playedGames": 18,
+      "playedGames": 19,
       "form": null,
       "won": 12,
-      "draw": 5,
+      "draw": 6,
       "lost": 1,
-      "points": 41,
+      "points": 42,
       "goalsFor": 31,
       "goalsAgainst": 16,
       "goalDifference": 15
@@ -35,9 +35,9 @@
       "draw": 4,
       "lost": 4,
       "points": 37,
-      "goalsFor": 40,
+      "goalsFor": 41,
       "goalsAgainst": 14,
-      "goalDifference": 26
+      "goalDifference": 27
     },
     {
       "position": 3,
@@ -61,6 +61,25 @@
     {
       "position": 4,
       "team": {
+        "id": 64,
+        "name": "Liverpool FC",
+        "shortName": "Liverpool",
+        "tla": "LIV",
+        "crest": "https://crests.football-data.org/64.png"
+      },
+      "playedGames": 19,
+      "form": null,
+      "won": 9,
+      "draw": 7,
+      "lost": 3,
+      "points": 34,
+      "goalsFor": 29,
+      "goalsAgainst": 19,
+      "goalDifference": 10
+    },
+    {
+      "position": 5,
+      "team": {
         "id": 341,
         "name": "Leeds United FC",
         "shortName": "Leeds United",
@@ -78,25 +97,6 @@
       "goalDifference": 15
     },
     {
-      "position": 5,
-      "team": {
-        "id": 64,
-        "name": "Liverpool FC",
-        "shortName": "Liverpool",
-        "tla": "LIV",
-        "crest": "https://crests.football-data.org/64.png"
-      },
-      "playedGames": 18,
-      "form": null,
-      "won": 9,
-      "draw": 6,
-      "lost": 3,
-      "points": 33,
-      "goalsFor": 29,
-      "goalsAgainst": 19,
-      "goalDifference": 10
-    },
-    {
       "position": 6,
       "team": {
         "id": 402,
@@ -105,15 +105,15 @@
         "tla": "BRE",
         "crest": "https://crests.football-data.org/402.png"
       },
-      "playedGames": 18,
+      "playedGames": 19,
       "form": null,
       "won": 7,
       "draw": 8,
-      "lost": 3,
+      "lost": 4,
       "points": 29,
       "goalsFor": 32,
-      "goalsAgainst": 18,
-      "goalDifference": 14
+      "goalsAgainst": 19,
+      "goalDifference": 13
     },
     {
       "position": 7,
@@ -200,12 +200,12 @@
         "tla": "HUL",
         "crest": "https://crests.football-data.org/322.png"
       },
-      "playedGames": 18,
+      "playedGames": 19,
       "form": null,
       "won": 6,
-      "draw": 7,
+      "draw": 8,
       "lost": 5,
-      "points": 25,
+      "points": 26,
       "goalsFor": 23,
       "goalsAgainst": 22,
       "goalDifference": 1
@@ -238,12 +238,12 @@
         "tla": "NOT",
         "crest": "https://crests.football-data.org/351.png"
       },
-      "playedGames": 18,
+      "playedGames": 19,
       "form": null,
       "won": 4,
-      "draw": 7,
+      "draw": 8,
       "lost": 7,
-      "points": 19,
+      "points": 20,
       "goalsFor": 19,
       "goalsAgainst": 25,
       "goalDifference": -6
@@ -270,6 +270,25 @@
     {
       "position": 15,
       "team": {
+        "id": 71,
+        "name": "Sunderland AFC",
+        "shortName": "Sunderland",
+        "tla": "SUN",
+        "crest": "https://crests.football-data.org/71.png"
+      },
+      "playedGames": 19,
+      "form": null,
+      "won": 4,
+      "draw": 6,
+      "lost": 9,
+      "points": 18,
+      "goalsFor": 16,
+      "goalsAgainst": 27,
+      "goalDifference": -11
+    },
+    {
+      "position": 16,
+      "team": {
         "id": 66,
         "name": "Manchester United FC",
         "shortName": "Man United",
@@ -283,27 +302,8 @@
       "lost": 10,
       "points": 17,
       "goalsFor": 27,
-      "goalsAgainst": 38,
-      "goalDifference": -11
-    },
-    {
-      "position": 16,
-      "team": {
-        "id": 71,
-        "name": "Sunderland AFC",
-        "shortName": "Sunderland",
-        "tla": "SUN",
-        "crest": "https://crests.football-data.org/71.png"
-      },
-      "playedGames": 18,
-      "form": null,
-      "won": 4,
-      "draw": 5,
-      "lost": 9,
-      "points": 17,
-      "goalsFor": 16,
-      "goalsAgainst": 27,
-      "goalDifference": -11
+      "goalsAgainst": 39,
+      "goalDifference": -12
     },
     {
       "position": 17,
@@ -314,12 +314,12 @@
         "tla": "COV",
         "crest": "https://crests.football-data.org/1076.png"
       },
-      "playedGames": 18,
+      "playedGames": 19,
       "form": null,
       "won": 5,
-      "draw": 1,
+      "draw": 2,
       "lost": 12,
-      "points": 16,
+      "points": 17,
       "goalsFor": 19,
       "goalsAgainst": 40,
       "goalDifference": -21
@@ -327,40 +327,40 @@
     {
       "position": 18,
       "team": {
-        "id": 63,
-        "name": "Fulham FC",
-        "shortName": "Fulham",
-        "tla": "FUL",
-        "crest": "https://crests.football-data.org/63.png"
-      },
-      "playedGames": 18,
-      "form": null,
-      "won": 2,
-      "draw": 7,
-      "lost": 9,
-      "points": 13,
-      "goalsFor": 16,
-      "goalsAgainst": 29,
-      "goalDifference": -13
-    },
-    {
-      "position": 19,
-      "team": {
         "id": 354,
         "name": "Crystal Palace FC",
         "shortName": "Crystal Palace",
         "tla": "CRY",
         "crest": "https://crests.football-data.org/354.png"
       },
-      "playedGames": 18,
+      "playedGames": 19,
       "form": null,
-      "won": 3,
+      "won": 4,
       "draw": 4,
       "lost": 11,
-      "points": 13,
-      "goalsFor": 23,
+      "points": 16,
+      "goalsFor": 24,
       "goalsAgainst": 41,
-      "goalDifference": -18
+      "goalDifference": -17
+    },
+    {
+      "position": 19,
+      "team": {
+        "id": 63,
+        "name": "Fulham FC",
+        "shortName": "Fulham",
+        "tla": "FUL",
+        "crest": "https://crests.football-data.org/63.png"
+      },
+      "playedGames": 19,
+      "form": null,
+      "won": 2,
+      "draw": 8,
+      "lost": 9,
+      "points": 14,
+      "goalsFor": 16,
+      "goalsAgainst": 29,
+      "goalDifference": -13
     },
     {
       "position": 20,
@@ -371,12 +371,12 @@
         "tla": "IPS",
         "crest": "https://crests.football-data.org/349.png"
       },
-      "playedGames": 18,
+      "playedGames": 19,
       "form": null,
       "won": 3,
-      "draw": 4,
+      "draw": 5,
       "lost": 11,
-      "points": 13,
+      "points": 14,
       "goalsFor": 18,
       "goalsAgainst": 39,
       "goalDifference": -21
@@ -12352,11 +12352,11 @@
       },
       "id": 560730,
       "utcDate": "2027-01-02T12:30:00Z",
-      "status": "IN_PLAY",
+      "status": "FINISHED",
       "matchday": 19,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2027-01-02T14:09:20Z",
+      "lastUpdated": "2027-01-02T14:29:36Z",
       "homeTeam": {
         "id": 397,
         "name": "Brighton & Hove Albion FC",
@@ -12375,7 +12375,7 @@
         "winner": "HOME_TEAM",
         "duration": "REGULAR",
         "fullTime": {
-          "home": 3,
+          "home": 4,
           "away": 2
         },
         "halfTime": {
@@ -12418,11 +12418,11 @@
       },
       "id": 560723,
       "utcDate": "2027-01-02T15:00:00Z",
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "matchday": 19,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2027-01-02T00:20:29Z",
+      "lastUpdated": "2027-01-02T15:40:00Z",
       "homeTeam": {
         "id": 402,
         "name": "Brentford FC",
@@ -12438,11 +12438,11 @@
         "crest": "https://crests.football-data.org/354.png"
       },
       "score": {
-        "winner": null,
+        "winner": "DRAW",
         "duration": "REGULAR",
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 1,
+          "away": 1
         },
         "halfTime": {
           "home": null,
@@ -12484,11 +12484,11 @@
       },
       "id": 560725,
       "utcDate": "2027-01-02T15:00:00Z",
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "matchday": 19,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2027-01-02T00:20:29Z",
+      "lastUpdated": "2027-01-02T15:40:00Z",
       "homeTeam": {
         "id": 57,
         "name": "Arsenal FC",
@@ -12504,11 +12504,11 @@
         "crest": "https://crests.football-data.org/349.png"
       },
       "score": {
-        "winner": null,
+        "winner": "DRAW",
         "duration": "REGULAR",
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 0
         },
         "halfTime": {
           "home": null,
@@ -12550,11 +12550,11 @@
       },
       "id": 560726,
       "utcDate": "2027-01-02T15:00:00Z",
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "matchday": 19,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2027-01-02T00:20:29Z",
+      "lastUpdated": "2027-01-02T15:40:00Z",
       "homeTeam": {
         "id": 71,
         "name": "Sunderland AFC",
@@ -12570,11 +12570,11 @@
         "crest": "https://crests.football-data.org/322.png"
       },
       "score": {
-        "winner": null,
+        "winner": "DRAW",
         "duration": "REGULAR",
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 0
         },
         "halfTime": {
           "home": null,
@@ -12616,11 +12616,11 @@
       },
       "id": 560727,
       "utcDate": "2027-01-02T15:00:00Z",
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "matchday": 19,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2027-01-02T01:32:00Z",
+      "lastUpdated": "2027-01-02T15:40:00Z",
       "homeTeam": {
         "id": 64,
         "name": "Liverpool FC",
@@ -12636,11 +12636,11 @@
         "crest": "https://crests.football-data.org/1076.png"
       },
       "score": {
-        "winner": null,
+        "winner": "DRAW",
         "duration": "REGULAR",
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 0
         },
         "halfTime": {
           "home": null,
@@ -12682,11 +12682,11 @@
       },
       "id": 560729,
       "utcDate": "2027-01-02T15:00:00Z",
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "matchday": 19,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2027-01-02T00:20:29Z",
+      "lastUpdated": "2027-01-02T15:39:28Z",
       "homeTeam": {
         "id": 351,
         "name": "Nottingham Forest FC",
@@ -12702,11 +12702,11 @@
         "crest": "https://crests.football-data.org/63.png"
       },
       "score": {
-        "winner": null,
+        "winner": "DRAW",
         "duration": "REGULAR",
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 0
         },
         "halfTime": {
           "home": null,
@@ -12782,7 +12782,14 @@
       "odds": {
         "msg": "Activate Odds-Package in User-Panel to retrieve odds."
       },
-      "referees": []
+      "referees": [
+        {
+          "id": 11430,
+          "name": "Simon Hooper",
+          "type": "REFEREE",
+          "nationality": "England"
+        }
+      ]
     },
     {
       "area": {
