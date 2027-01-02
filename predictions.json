@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T06:53:10+00:00",
+ "updated": "2027-01-02T14:10:16+00:00",
  "order": [
   "PL",
   "PD",
@@ -300,8 +300,11 @@
        "name": "Man United"
       },
       "kickoff": "2027-01-02T12:30:00Z",
-      "status": "SCHEDULED",
-      "score": null
+      "status": "LIVE",
+      "score": [
+       3,
+       2
+      ]
      },
      {
       "home": {
@@ -676,89 +679,47 @@
     }
    ],
    "results": {
-    "label": "Matchweek 23",
+    "label": "Matchweek 18",
     "fixtures": [
+     {
+      "home": {
+       "code": "RAY",
+       "name": "Rayo Vallecano"
+      },
+      "away": {
+       "code": "ATL",
+       "name": "Atleti"
+      },
+      "kickoff": "2027-01-02T13:00:00Z",
+      "status": "LIVE",
+      "score": [
+       1,
+       1
+      ]
+     },
+     {
+      "home": {
+       "code": "LEV",
+       "name": "Levante"
+      },
+      "away": {
+       "code": "VAL",
+       "name": "Valencia"
+      },
+      "kickoff": "2027-01-02T15:15:00Z",
+      "status": "SCHEDULED",
+      "score": null
+     },
      {
       "home": {
        "code": "RSO",
        "name": "Real Sociedad"
       },
       "away": {
-       "code": "RMA",
-       "name": "Real Madrid"
-      },
-      "kickoff": "2026-12-02T18:00:00Z",
-      "status": "FT",
-      "score": [
-       0,
-       4
-      ]
-     },
-     {
-      "home": {
-       "code": "BAR",
-       "name": "Barça"
-      },
-      "away": {
-       "code": "ATL",
-       "name": "Atleti"
-      },
-      "kickoff": "2026-12-02T20:30:00Z",
-      "status": "FT",
-      "score": [
-       2,
-       1
-      ]
-     },
-     {
-      "home": {
-       "code": "ATH",
-       "name": "Athletic"
-      },
-      "away": {
        "code": "OSA",
        "name": "Osasuna"
       },
-      "kickoff": "2027-02-07T00:00:00Z",
-      "status": "SCHEDULED",
-      "score": null
-     },
-     {
-      "home": {
-       "code": "ALA",
-       "name": "Alavés"
-      },
-      "away": {
-       "code": "CEL",
-       "name": "Celta"
-      },
-      "kickoff": "2027-02-07T00:00:00Z",
-      "status": "SCHEDULED",
-      "score": null
-     },
-     {
-      "home": {
-       "code": "BET",
-       "name": "Real Betis"
-      },
-      "away": {
-       "code": "SEV",
-       "name": "Sevilla FC"
-      },
-      "kickoff": "2027-02-07T00:00:00Z",
-      "status": "SCHEDULED",
-      "score": null
-     },
-     {
-      "home": {
-       "code": "ELC",
-       "name": "Elche"
-      },
-      "away": {
-       "code": "LEV",
-       "name": "Levante"
-      },
-      "kickoff": "2027-02-07T00:00:00Z",
+      "kickoff": "2027-01-02T17:30:00Z",
       "status": "SCHEDULED",
       "score": null
      },
@@ -768,49 +729,88 @@
        "name": "Espanyol"
       },
       "away": {
-       "code": "RAY",
-       "name": "Rayo Vallecano"
+       "code": "BAR",
+       "name": "Barça"
       },
-      "kickoff": "2027-02-07T00:00:00Z",
+      "kickoff": "2027-01-02T20:00:00Z",
       "status": "SCHEDULED",
       "score": null
      },
      {
       "home": {
-       "code": "GET",
-       "name": "Getafe"
-      },
-      "away": {
        "code": "VIL",
        "name": "Villarreal"
       },
-      "kickoff": "2027-02-07T00:00:00Z",
+      "away": {
+       "code": "SEV",
+       "name": "Sevilla FC"
+      },
+      "kickoff": "2027-01-03T13:00:00Z",
       "status": "SCHEDULED",
       "score": null
      },
      {
       "home": {
-       "code": "DEP",
-       "name": "Deportivo"
+       "code": "RMA",
+       "name": "Real Madrid"
       },
       "away": {
-       "code": "MAL",
-       "name": "Málaga"
+       "code": "GET",
+       "name": "Getafe"
       },
-      "kickoff": "2027-02-07T00:00:00Z",
+      "kickoff": "2027-01-03T15:15:00Z",
       "status": "SCHEDULED",
       "score": null
      },
      {
       "home": {
-       "code": "VAL",
-       "name": "Valencia"
-      },
-      "away": {
        "code": "SAN",
        "name": "Santander"
       },
-      "kickoff": "2027-02-07T00:00:00Z",
+      "away": {
+       "code": "ATH",
+       "name": "Athletic"
+      },
+      "kickoff": "2027-01-03T17:30:00Z",
+      "status": "SCHEDULED",
+      "score": null
+     },
+     {
+      "home": {
+       "code": "MAL",
+       "name": "Málaga"
+      },
+      "away": {
+       "code": "ELC",
+       "name": "Elche"
+      },
+      "kickoff": "2027-01-03T17:30:00Z",
+      "status": "SCHEDULED",
+      "score": null
+     },
+     {
+      "home": {
+       "code": "CEL",
+       "name": "Celta"
+      },
+      "away": {
+       "code": "DEP",
+       "name": "Deportivo"
+      },
+      "kickoff": "2027-01-03T20:00:00Z",
+      "status": "SCHEDULED",
+      "score": null
+     },
+     {
+      "home": {
+       "code": "BET",
+       "name": "Real Betis"
+      },
+      "away": {
+       "code": "ALA",
+       "name": "Alavés"
+      },
+      "kickoff": "2027-01-04T20:00:00Z",
       "status": "SCHEDULED",
       "score": null
      }

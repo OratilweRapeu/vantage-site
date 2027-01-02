@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-02T08:21:08Z",
+  "updated": "2027-01-02T14:09:51Z",
   "table": [
     {
       "position": 1,
@@ -23,6 +23,25 @@
     {
       "position": 2,
       "team": {
+        "id": 397,
+        "name": "Brighton & Hove Albion FC",
+        "shortName": "Brighton Hove",
+        "tla": "BHA",
+        "crest": "https://crests.football-data.org/397.png"
+      },
+      "playedGames": 19,
+      "form": null,
+      "won": 11,
+      "draw": 4,
+      "lost": 4,
+      "points": 37,
+      "goalsFor": 40,
+      "goalsAgainst": 14,
+      "goalDifference": 26
+    },
+    {
+      "position": 3,
+      "team": {
         "id": 65,
         "name": "Manchester City FC",
         "shortName": "Man City",
@@ -38,25 +57,6 @@
       "goalsFor": 34,
       "goalsAgainst": 22,
       "goalDifference": 12
-    },
-    {
-      "position": 3,
-      "team": {
-        "id": 397,
-        "name": "Brighton & Hove Albion FC",
-        "shortName": "Brighton Hove",
-        "tla": "BHA",
-        "crest": "https://crests.football-data.org/397.png"
-      },
-      "playedGames": 18,
-      "form": null,
-      "won": 10,
-      "draw": 4,
-      "lost": 4,
-      "points": 34,
-      "goalsFor": 37,
-      "goalsAgainst": 12,
-      "goalDifference": 25
     },
     {
       "position": 4,
@@ -276,15 +276,15 @@
         "tla": "MUN",
         "crest": "https://crests.football-data.org/66.png"
       },
-      "playedGames": 18,
+      "playedGames": 19,
       "form": null,
       "won": 4,
       "draw": 5,
-      "lost": 9,
+      "lost": 10,
       "points": 17,
-      "goalsFor": 25,
-      "goalsAgainst": 35,
-      "goalDifference": -10
+      "goalsFor": 27,
+      "goalsAgainst": 38,
+      "goalDifference": -11
     },
     {
       "position": 16,
@@ -12352,11 +12352,11 @@
       },
       "id": 560730,
       "utcDate": "2027-01-02T12:30:00Z",
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "matchday": 19,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2027-01-02T00:20:29Z",
+      "lastUpdated": "2027-01-02T14:09:20Z",
       "homeTeam": {
         "id": 397,
         "name": "Brighton & Hove Albion FC",
@@ -12372,21 +12372,28 @@
         "crest": "https://crests.football-data.org/66.png"
       },
       "score": {
-        "winner": null,
+        "winner": "HOME_TEAM",
         "duration": "REGULAR",
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 3,
+          "away": 2
         },
         "halfTime": {
-          "home": null,
-          "away": null
+          "home": 1,
+          "away": 0
         }
       },
       "odds": {
         "msg": "Activate Odds-Package in User-Panel to retrieve odds."
       },
-      "referees": []
+      "referees": [
+        {
+          "id": 11520,
+          "name": "Paul Tierney",
+          "type": "REFEREE",
+          "nationality": "England"
+        }
+      ]
     },
     {
       "area": {
@@ -12445,7 +12452,14 @@
       "odds": {
         "msg": "Activate Odds-Package in User-Panel to retrieve odds."
       },
-      "referees": []
+      "referees": [
+        {
+          "id": 81840,
+          "name": "Lewis Smith",
+          "type": "REFEREE",
+          "nationality": "England"
+        }
+      ]
     },
     {
       "area": {
@@ -12504,7 +12518,14 @@
       "odds": {
         "msg": "Activate Odds-Package in User-Panel to retrieve odds."
       },
-      "referees": []
+      "referees": [
+        {
+          "id": 11446,
+          "name": "Robert Jones",
+          "type": "REFEREE",
+          "nationality": "England"
+        }
+      ]
     },
     {
       "area": {
@@ -12563,7 +12584,14 @@
       "odds": {
         "msg": "Activate Odds-Package in User-Panel to retrieve odds."
       },
-      "referees": []
+      "referees": [
+        {
+          "id": 213813,
+          "name": "Sam Barrott",
+          "type": "REFEREE",
+          "nationality": "England"
+        }
+      ]
     },
     {
       "area": {
@@ -12622,7 +12650,14 @@
       "odds": {
         "msg": "Activate Odds-Package in User-Panel to retrieve odds."
       },
-      "referees": []
+      "referees": [
+        {
+          "id": 11378,
+          "name": "Tony Harrington",
+          "type": "REFEREE",
+          "nationality": "England"
+        }
+      ]
     },
     {
       "area": {
@@ -12681,7 +12716,14 @@
       "odds": {
         "msg": "Activate Odds-Package in User-Panel to retrieve odds."
       },
-      "referees": []
+      "referees": [
+        {
+          "id": 23568,
+          "name": "Jarred Gillett",
+          "type": "REFEREE",
+          "nationality": "Australia"
+        }
+      ]
     },
     {
       "area": {
