@@ -1273,7 +1273,7 @@
   },
   {
     "md": 19,
-    "date": "2027-01-01",
+    "date": "2027-01-02",
     "t": [
       {
         "n": "Arsenal FC",
@@ -1291,14 +1291,14 @@
         "pts": 34
       },
       {
-        "n": "Liverpool FC",
+        "n": "Leeds United FC",
         "p": 4,
         "pts": 33
       },
       {
-        "n": "Leeds United FC",
+        "n": "Liverpool FC",
         "p": 5,
-        "pts": 31
+        "pts": 33
       },
       {
         "n": "Brentford FC",
@@ -1336,12 +1336,12 @@
         "pts": 24
       },
       {
-        "n": "Everton FC",
+        "n": "Nottingham Forest FC",
         "p": 13,
-        "pts": 20
+        "pts": 19
       },
       {
-        "n": "Nottingham Forest FC",
+        "n": "Everton FC",
         "p": 14,
         "pts": 19
       },
