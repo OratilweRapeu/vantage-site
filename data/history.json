@@ -1167,7 +1167,7 @@
   },
   {
     "md": 18,
-    "date": "2026-12-31",
+    "date": "2027-01-02",
     "t": [
       {
         "n": "Arsenal FC",
@@ -1185,14 +1185,14 @@
         "pts": 34
       },
       {
-        "n": "Liverpool FC",
+        "n": "Leeds United FC",
         "p": 4,
         "pts": 33
       },
       {
-        "n": "Leeds United FC",
+        "n": "Liverpool FC",
         "p": 5,
-        "pts": 30
+        "pts": 33
       },
       {
         "n": "Brentford FC",
